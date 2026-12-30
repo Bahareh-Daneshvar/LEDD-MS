@@ -1,5 +1,6 @@
 """Offline integrity checks. Uses only Python's standard library."""
 import argparse
+import base64
 import csv
 import gzip
 import hashlib
@@ -26,6 +27,16 @@ def verify_replay(rebuilt):
     raw = re.search(r'type="application/json">(.*?)</script>', text, re.S).group(1)
     log = json.loads(raw)["log"]
     assert set(log) == {"pair", "hold", "natural"}
+    preview = re.search(r'data:image/png;base64,([^"]+)', text).group(1)
+    assert base64.b64decode(preview) == (ROOT / "figures/LEDD-MS_Figure2.png").read_bytes()
+    for rel in ["docs/index.html", "replay/Interactive_Supplement_I1.html"]:
+        html = (ROOT / rel).read_text(encoding="utf-8")
+        saved = json.JSONDecoder().raw_decode(html.split("const DS=", 1)[1])[0]
+        assert saved["series"] == log, rel
+        for href in re.findall(r'(?:href|src|poster)="([^"]+)"', html.split("<script>")[0]):
+            target = href.split("#")[0]
+            if target:
+                assert (ROOT / rel).parent.joinpath(target).is_file(), target
     for case, starts in (("pair", [15, 27]), ("hold", [15]), ("natural", [])):
         path = log[case]
         assert [z["t"] for z in path] == list(range(38))

@@ -1,15 +1,40 @@
-<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LEDD-MS · Block-by-block replay</title>
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEDD-MS · Figure 2 · Block-by-block replay</title>
 <style>
 *{box-sizing:border-box}a{color:#126191;text-underline-offset:3px}body{margin:0;background:#f1f5f7;color:#142f43;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
 main{max-width:1120px;margin:auto;padding:22px}h1,h2,p{margin:0}h1{font-size:clamp(21px,3vw,32px);letter-spacing:-.8px}h2{font-size:17px}header,.flex,.control,.steps{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.between{justify-content:space-between}header{margin-bottom:16px}.small,small{color:#526b7a;font-size:13px}.tag{font-size:12px;font-weight:750;color:#08766c;letter-spacing:1.2px;text-transform:uppercase}button,select{border:1px solid #bbcdd6;cursor:pointer;color:inherit;font:inherit;background:white;border-radius:6px;padding:7px 11px;font-weight:550}button:hover{background:#e6f1f7}button:disabled{opacity:.45;cursor:auto}#play{background:#153c59;color:white;width:100px}#time{font-weight:750;font-size:19px;min-width:104px}input{accent-color:#08766c;min-width:100px;flex:1;cursor:pointer}.card{min-width:0;border:1px solid #d9e3e9;background:white;border-radius:10px;padding:18px;margin:12px 0}.steps{gap:6px;margin-top:12px}.steps button{font-size:12px;padding:4px 8px;border:1px solid #d3e2ea}.steps button.sel{background:#075e95;color:white}.steps button:hover{border-color:#08766c}svg{width:100%;display:block}#state{font-size:21px;font-weight:750;line-height:1.2}.status{border-left:4px solid #08766c;padding-left:13px;margin:15px 0 6px}#note{margin-top:4px;color:#354f60;min-height:44px}.two{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}.two .card{margin:0}.metrics{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:12px 0}.metrics div{background:#f1f6f9;flex:1;padding:7px 10px;border-radius:5px;white-space:nowrap}.metrics b{display:block;font-size:21px;color:#0f5786}.metrics small{font-size:12px}
-table{width:100%;border-collapse:collapse;line-height:1.3;font-size:14px;text-align:right;margin:12px 0}th,td{border-bottom:1px solid #dbe5ea;padding:7px 4px}td:first-child,th:first-child{text-align:left}th{font-weight:600;font-size:13px;color:#4b6272}.rank{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin:7px 0 12px}.rank span{padding:5px 0;background:#e8f0f4;text-align:center;font-weight:600;border-radius:3px}.rank .yes{background:#007b71;color:white}#report small{display:block;margin-top:8px}.large{font-size:18px;font-weight:700}.control{gap:7px}footer{margin:12px 0 4px;color:#526b7a;font-size:13px}#graph{overflow:auto}#graph svg{min-width:675px}#persian{font:15px/1.9 Tahoma,Arial,sans-serif;color:#164a62;margin:4px 0 7px}#fa{font:14px Tahoma,Arial,sans-serif;border:none;padding:4px 0 4px 12px;color:#246284}.warn{color:#9b4c06}.good{color:#08766c}#key{margin:6px 0}
+table{width:100%;border-collapse:collapse;line-height:1.3;font-size:14px;text-align:right;margin:12px 0}th,td{border-bottom:1px solid #dbe5ea;padding:7px 4px}td:first-child,th:first-child{text-align:left}th{font-weight:600;font-size:13px;color:#4b6272}.rank{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin:7px 0 12px}.rank span{padding:5px 0;background:#e8f0f4;text-align:center;font-weight:600;border-radius:3px}.rank .yes{background:#007b71;color:white}#report small{display:block;margin-top:8px}.large{font-size:18px;font-weight:700}.control{gap:7px}footer{margin:12px 0 4px;color:#526b7a;font-size:13px}#graph{overflow:auto}#graph svg{min-width:675px}.warn{color:#9b4c06}.good{color:#08766c}#key{margin:6px 0}
 @media (max-width:800px){main{padding:10px}.card{padding:12px}.two{grid-template-columns:minmax(0,1fr);gap:12px}.metrics{gap:5px}.metrics div{padding:6px}.metrics b{font-size:17px}th,td{font-size:12px;padding:6px 2px}.steps{gap:4px}.control input{flex-basis:100%;order:4}header select{max-width:100%}#note{min-height:auto}#time{margin-left:auto}}
+.detail{margin:14px 0 4px;border-top:1px solid #d7e4eb;padding-top:11px}
+.detail summary{cursor:pointer;color:#1164a4;font-weight:600}
+#report .extra{padding:9px 11px;background:#edf5f8;border-radius:6px;margin-top:10px;font-size:14px;line-height:1.45}
+#det .extra{margin-top:10px;font-size:14px;line-height:1.4}
+#report .rank{flex-wrap:wrap} #report .rank span{flex:1;min-width:18px;text-align:center}
+#persian{margin:6px 0 0;background:#f0f6f8;color:#163449;padding:10px 14px;border-radius:6px;line-height:1.9}
+#fa{font-size:14px;padding:5px 12px}
+.formats{display:flex;align-items:center;gap:9px 17px;flex-wrap:wrap;font-size:14px;margin-bottom:16px}
+.formats a{font-weight:600;text-decoration-thickness:1px}
+.formats a:first-child{color:#006e60}
+#art summary,#movie summary{cursor:pointer;color:#143d58;font-weight:650}
+#art img,video{width:100%;height:auto;display:block;margin:12px auto 0;max-width:940px}
+.formats small{margin-left:auto}
+#speed{font-size:14px}
+@media(max-width:620px){#slider{order:9;flex:1 0 100%}#time{margin-left:auto;text-align:right;font-size:16px}#play{width:82px}#speed{width:68px;padding:7px 2px}#back,#next{padding:7px}#note{min-height:0}.formats{gap:7px 12px;font-size:13px}.formats small{display:none}#state{flex:1;min-width:130px;font-size:18px}.status{padding-left:9px}.detail{overflow:auto}.card{overflow-wrap:anywhere}}
 </style>
 <main>
-<header><div><div class=tag>LEDD-MS &nbsp; / &nbsp; Principal Replication</div><h1>From an incoming block to a diagnosis</h1><p class=small>Controlled Gaussian stream · 38 blocks × 250 rows · 10 features · seed 11300002</p></div>
+<header><div><div class=tag>LEDD-MS &nbsp; / &nbsp; Figure 2 &nbsp; / &nbsp; Principal Replication</div><h1>From an incoming block to a diagnosis</h1><p class=small>Controlled Gaussian stream · 38 blocks × 250 rows · 10 features · seed 11300002</p></div>
 <label><div class=small>Replay path</div><select id=path><option value=pair>Two shifts</option><option value=hold>First shift only</option><option value=natural>No shifts</option></select></label></header>
-<div class=card><div class=control><button id=play>▶ Play</button><button aria-label="Previous block" id=back>←</button><button id=next aria-label="Next block">→</button><input id=slider type=range min=0 max=37 step=1 value=0 aria-label="Block index"><output id=time></output></div>
+<nav class=formats aria-label="Figure formats">
+<a id=visual href="__VISUAL__">Visual walkthrough ↗</a>
+<a href="#art">Full figure</a>
+<a href="#movie">Video S1 · 1:36</a>
+<a href="__FIG__.pdf">PDF</a>
+<a href="__FIG__.png">PNG</a>
+<a download href="__OFFLINE__">Offline replay</a>
+<small>Recorded outputs · Zero-based indexing</small>
+</nav>
+<noscript>This replay requires JavaScript. You can still use the PDF and video.</noscript>
+<div class=card><div class=control><button id=play>▶ Play</button><button aria-label="Previous block" id=back>←</button><button id=next aria-label="Next block">→</button><input id=slider type=range min=0 max=37 step=1 value=0 aria-label="Block index"><select id=speed aria-label="Playback speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="0.5">0.5×</option></select><output id=time></output></div>
 <div class=steps id=jump></div>
 <div style="margin:10px 0 0" class=small>Explore &nbsp; <a href="#pair-22">Renewal at 22</a> &nbsp; · &nbsp; <a href="#pair-27">Two reports at 27</a> &nbsp; · &nbsp; <a href="#hold-27">Omit the second shift</a> &nbsp; · &nbsp; <a href="#natural-33">An isolated warning</a></div>
 <div class=status><div class="flex between"><div id=state></div><button id=fa lang=fa>توضیح فارسی</button></div><p id=note></p><p id=persian dir=rtl lang=fa hidden></p></div>
@@ -21,7 +46,15 @@ table{width:100%;border-collapse:collapse;line-height:1.3;font-size:14px;text-al
 <div class=card><h2>What did it report?</h2><div id=report></div></div>
 </div>
 <div class=card><h2>Same random draws, different interventions</h2><div id=controls></div><p class=small>The streams share the same underlying noise. Compare the decision at the selected block and the list of confirmed alarms so far. Only R can initiate an alarm.</p></div>
-<footer>Replay of a controlled example from the primary monitor. Block and feature IDs start at zero. Ground truth is shown only for interpretation. View tails and ranks are empirical. Green cells show pooled support based on the two candidate blocks without using the target size. Signed differences use the query block minus the corresponding four fitting blocks.</footer>
+<details class=card id=art><summary>Figure 2 · Observations, decisions and feature reports</summary>
+<img loading=lazy src="__FIG__.png" alt="An initial mean change in features 6 and 9, then a new correlation between features 2 and 8. Alarms occur at blocks 15 and 27.">
+</details>
+<details class=card id=movie><summary>Video S1 · Follow the two alarms</summary>
+<p class=small>Silent walkthrough with on-screen explanations. The video uses five views of the same example shown in the three panels of Figure 2.</p>
+<video controls playsinline preload=none poster="__MEDIA__Video_S1_Still.png" src="__MEDIA__Video_S1_Figure_2.mp4"></video>
+<p><a href="__MEDIA__Video_S1_Figure_2.mp4">Open video separately</a></p>
+</details>
+<footer>Replay of a controlled example from the primary monitor. Block and feature IDs start at zero. Ground truth is shown only for interpretation. View tails and ranks are empirical. The support checks use no target size. Signed differences use the query block minus the corresponding four fitting blocks. The visualisation uses AI-assisted code and recorded monitor outputs.</footer>
 </main>
 <script>
 const DS=__BUNDLE__,g=id=>document.getElementById(id),keys=['pair','hold','natural'],names=['Two shifts','First only','No shifts'],states={fit:'Fitting',calibrate:'Calibration',quiet:'Quiet',warning:'Early warning',confirm:'Confirmed alarm',open:'Episode open',renew:'Reference renewed'};
@@ -75,6 +108,7 @@ function render(){
 const rows=DS.series[k],r=rows[i],msg=message(r);
 g('time').textContent='Block '+i+' / 37';g('slider').value=i;g('back').disabled=i===0;g('next').disabled=i===37;
 g('state').textContent=msg[0];g('note').textContent=msg[1];g('persian').textContent=msg[2];
+g('visual').href='__VISUAL__#'+k+'-'+i;
 g('state').className=r.state==='warning'?'warn':r.started||r.refreshed?'good':'';
 g('jump').innerHTML=([0,4,8,14,15,22,26,27,33,34,37]).map(t=>'<button class="'+(t===i?'sel':'')+'" data-t="'+t+'">'+t+' · '+(t===37?'End':states[rows[t].state])+'</button>').join('');
 const metrics=l=>'<div class=metrics>'+l.map(a=>'<div><small>'+a[0]+'</small><b>'+a[1]+'</b></div>').join('')+'</div>';
@@ -84,6 +118,11 @@ if(i<8)w+='<p class=small>Initialisation in progress. Scores start at block 8.</
 else{
  let o=r.R.source[0];w+='<b style="color:#1164a4">R rank '+r.R.J+'</b> &nbsp;·&nbsp; <b style="color:#724491">H rank '+r.H.J+'</b> &nbsp;·&nbsp; K = '+r.K+'<p class=small>R fit '+o+'–'+(o+3)+' · calibration '+(o+4)+'–'+(o+7)+' · H fixed at 0–7</p>';
  w+=tb(['View','R score','R tail','H score','H tail'],['G','M','D','V'].map((n,j)=>[['Global','Marginal','Pairwise','Regional'][j],...['R','H'].flatMap(z=>{let c=r[z].channels[n];return [f(c.raw),c.above_bank?'<b class=good>1/300</b>':f(c.tail)]})]))+'<div class=small>Smaller tails indicate stronger evidence. A dash indicates an unavailable view. Raw scales differ across views.</div>';
+}
+if(i>=8){
+ const event=r.started?'A second candidate confirms the alarm.':r.state==='warning'?'One candidate. The next block will decide whether to confirm.':r.active?'The episode remains open. No new start.':r.refreshed?'The reference was updated before scoring this block.':'No alarm is open.';
+ w+='<div class="extra"><b>Decision</b> · J(R) = '+r.R.J+(r.candidate?' ≤ 7':' > 7')+'. '+event+'</div>';
+ if(r.signed)w+='<details class="detail"><summary>Signed differences for this block</summary>'+tb(['Reference','Δ mean x₆','Δ mean x₉','Δ r(2, 8)'],['R','H'].map(z=>[z,delta(r.signed[z].mean6),delta(r.signed[z].mean9),delta(r.signed[z].corr28)]))+'<p class="small">The value in this block minus the value in the four fitting blocks. The historical comparison has no alarm vote.</p></details>';
 }
 g('det').innerHTML=w;
 let a=rows.slice(0,i+1).filter(z=>z.started).at(-1),rep='';
@@ -95,7 +134,14 @@ for(let [name,l,ref] of [['shared','Shared reference R = H','R'],['current','Rec
  let q=a.explanation[name];if(!q)continue;let u=a.signed[ref];
  rep+='<small>'+l+'</small><div class=rank>'+q.ranking.map(z=>'<span class="'+(a.pool[name].includes(z)?'yes':'')+'">'+z+'</span>').join('')+'</div><p class=small>Δ mean x₆ '+delta(u.mean6)+' · x₉ '+delta(u.mean9)+' · Δr '+delta(u.corr28)+'</p>';
 }
-rep+='<small>Feature IDs in rank order. Green marks two-block support. Single-block support agrees on this path.</small>';
+rep+='<small>Feature IDs in rank order. Green marks features flagged by both the single-block and pooled checks.</small>';
+}
+if(a){
+ const cm=a.R.channels, wm=-Math.log(cm.M.tail), wd=-Math.log(cm.D.tail);
+ const weights=[wm,wd].map(v=>(100*v/(wm+wd)).toFixed(1)+'%');
+ const pair=a.explanation.pair_evidence;
+ rep+='<div class="extra"><b>Ranking at block '+a.t+'</b><br>Marginal '+weights[0]+' · Pairwise '+weights[1]+'<br>Global fit contributes to the alarm only. With one component, the regional view is off.</div>';
+ rep+='<div class="extra"><b>What to inspect</b><br>'+(pair?'The correlation between features '+pair.i+' and '+pair.j+' increased by '+pair.delta.toFixed(3)+' relative to R. Features 6 and 9 still differ from the original baseline.':'Feature 6 moved up and feature 9 moved down relative to the initial reference.')+'</div>';
 }
 g('report').innerHTML=rep;
 g('controls').innerHTML=tb(['Path','J(R)','Status','Alarms so far'],keys.map((p,j)=>{let z=DS.series[p][i];return [names[j],z.R?.J??'—',states[z.state],DS.series[p].slice(0,i+1).filter(r=>r.started).map(r=>r.t).join(', ')||'—']}));
@@ -103,16 +149,29 @@ plot(rows);
 }
 function stop(){run=false;clearTimeout(timer);g('play').textContent='▶ Play'}
 function go(t){stop();i=Math.max(0,Math.min(37,t));render()}
-function tick(){if(i===37){stop();return}timer=setTimeout(()=>{i++;render();tick()},['confirm','warning','renew'].includes(DS.series[k][i].state)?2900:850)}
-g('play').onclick=()=>{if(run){stop();return}if(i===37){i=0;render()}run=true;g('play').textContent='Ⅱ Pause';tick()};
+function tick(){if(i===37){stop();return}timer=setTimeout(()=>{i++;render();tick()},(['confirm','warning','renew'].includes(DS.series[k][i].state)?2900:850)/(Number(g('speed').value)||1))}
+g('play').onclick=()=>{if(typeof g('movie').querySelector==='function')g('movie').querySelector('video').pause();if(run){stop();return}if(i===37){i=0;render()}run=true;g('play').textContent='Ⅱ Pause';tick()};
 g('jump').onclick=e=>{if(e.target.dataset.t)go(+e.target.dataset.t)};
 g('path').onchange=e=>{k=e.target.value;go(i)};g('next').onclick=()=>go(i+1);g('back').onclick=()=>go(i-1);g('slider').oninput=e=>go(+e.target.value);
 g('fa').onclick=()=>{g('persian').hidden=!g('persian').hidden;g('fa').textContent=g('persian').hidden?'توضیح فارسی':'بستن توضیح فارسی'};
-document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',e=>{if(link.hash===location.hash){e.preventDefault();fromLink()}}));
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',e=>{if(['#art','#movie'].includes(link.hash)){e.preventDefault();stop();const box=g(link.hash.slice(1));box.open=true;box.scrollIntoView();return}if(link.hash===location.hash){e.preventDefault();fromLink()}}));
 function fromLink(){
+ if(['#art','#movie'].includes(location.hash)){
+   stop();render();const box=g(location.hash.slice(1));box.open=true;box.scrollIntoView();return;
+ }
  const m=/^#(pair|hold|natural)-(\d{1,2})$/.exec(location.hash);
  if(m && +m[2]<38){k=m[1];g('path').value=k;go(+m[2])}else render();
 }
 window.addEventListener('hashchange',fromLink);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,select,button,video,summary,a'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(i+(e.key==='ArrowRight'?1:-1))}
+ else if(e.key===' '){e.preventDefault();g('play').click()}
+});
+if(typeof g('movie').querySelector==='function'){
+ const video=g('movie').querySelector('video');
+ video.addEventListener('play',stop);
+ g('movie').addEventListener('toggle',()=>{if(!g('movie').open)video.pause()});
+}
 fromLink()
 </script></html>

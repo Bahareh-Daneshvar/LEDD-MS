@@ -1,0 +1,10 @@
+Suite 1 (post hoc) | onset, panel, matches, distinct references, ranked LEDD-MS/Shapley/LIME, automatic One/Pool
+1 all 159 0 144 121 119 90 115
+1 sensitivity 131 0 116 107 105 74 94
+2 all 165 29 122 95 96 75 103
+2 sensitivity 138 29 97 82 83 62 83
+Replication | shift, paths, matched, both LEDD-MS/DF-Locate, both with strict containment LEDD-MS/DF-Locate
+mean 60 56 55 38 54 37
+scale 60 60 6 48 6 47
+pair 60 60 60 0 59 0
+all 180 176 121 86 119 84

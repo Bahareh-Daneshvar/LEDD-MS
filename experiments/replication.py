@@ -13,6 +13,7 @@ from threadpoolctl import threadpool_limits
 
 from ledd_ms.online_candidate import AlignedMonitor
 from .streams import replicate
+from ledd_ms.support import at_opening
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ("natural", "hold", "mean", "scale", "pair", "weak")
@@ -33,7 +34,7 @@ def matched(times, onset):
     return next((t for t in times if onset <= t <= onset + 2), None)
 
 
-def run_history(family, index, reference):
+def run_history(family, index, reference, subsets):
     seed, streams, first, second = replicate(family, index)
     # Identical input prefixes have identical states. Each branch gets a deep copy.
     base = AlignedMonitor(streams["natural"][:8], seed=seed)
@@ -46,7 +47,13 @@ def run_history(family, index, reference):
         stop, saved, events = (14, base, prefix) if key == "natural" else (26, shifted, common)
         assert np.array_equal(x[:stop], streams["hold"][:stop])
         model = deepcopy(saved)
-        output = events + [model.step(block) for block in x[stop:]]
+        output = list(events)
+        pooled = {}
+        for t in range(stop, len(x)):
+            info = model.step(x[t])
+            output.append(info)
+            if info['started'] and key in ('mean', 'scale', 'pair'):
+                pooled[t] = at_opening(model, x[t-1], x[t], info)
         starts = {r["t"]: r["explanation"] for r in output if r["started"]}
         recent = {t: (v.get("current") or v["shared"])["ranking"] for t, v in starts.items()}
         updates = [r["t"] for r in output if r["action"] == "adopt"]
@@ -69,6 +76,17 @@ def run_history(family, index, reference):
         assert old == json.loads(ref["anchor_order"]), (seed, key, "historical ranking")
         current = set(recent.get(b, [])[:len(second)]) == set(second)
         target = set(first + second)
+        if key in ('mean', 'scale', 'pair'):
+            saved_sets = subsets[seed, key]
+            assert ref['sha'] == saved_sets['sha']
+            assert set(second) == set(json.loads(saved_sets['recent']))
+            assert target == set(json.loads(saved_sets['cumulative']))
+            assert (b if b is not None else -1) == int(saved_sets['t'])
+            if b is not None:
+                result = pooled[b]
+                assert result['current']['source'][0] == int(saved_sets['source'])
+                for section, col in [('current','LEDR2'), ('historical','LEDH2')]:
+                    assert set(result[section]['supported']) == set(json.loads(saved_sets[col])), (seed, key, col)
         both = current and set(old[:len(target)]) == target
         rows[key] = dict(seed=seed, path=key, first=int(a is not None),
                          second=int(b is not None), unmatched=len(starts)-hits,
@@ -87,12 +105,14 @@ def main():
     args = parser.parse_args()
     with (ROOT / "reference/replication.csv").open() as f:
         reference = {(int(r["seed"]), r["path"]): r for r in csv.DictReader(f)}
+    with (ROOT / "reference/replication_subsets.csv").open() as f:
+        subsets = {(int(r["seed"]), r["path"]): r for r in csv.DictReader(f)}
     jobs = [(f, i) for f in range(2) for i in range(30)] if args.all else [(0, 2)]
     rows = []
     start = monotonic()
     with threadpool_limits(limits=1):
         for n, job in enumerate(jobs, 1):
-            rows.extend(run_history(*job, reference))
+            rows.extend(run_history(*job, reference, subsets))
             if n == 1 or n % 5 == 0:
                 print(f"{n}/{len(jobs)} histories checked in {monotonic()-start:.1f} s", flush=True)
     out = ROOT / "build"

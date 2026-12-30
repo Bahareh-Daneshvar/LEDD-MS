@@ -1,0 +1,22 @@
+Development alarms | method, paths, hits, U, U near returns, primary F1, masked-window F1
+ABCD-PCA 168 31 31 15 0.109127 0.123016
+CorrMax 168 175 22 0 0.571825 0.571825
+KS-W 168 140 6 3 0.467063 0.47004
+LEDD-MS 168 324 3 0 0.970238 0.970238
+Rolling 168 178 85 83 0.517063 0.588294
+Matched alarm rankings | panel, targets, matches, LEDD-MS, Shapley, LIME, LEDD-MS iAP
+archived 336 324 266 216 215 0.923113
+   Air Quality exact 26 of 28
+   Features, One exact/TP/predicted, Pool exact/TP/predicted 840 165 513 537 218 585 618
+expanded 336 324 258 216 215 0.92252
+   Air Quality exact 18 of 28
+   Features, One exact/TP/predicted, Pool exact/TP/predicted 868 159 513 537 210 588 618
+excluding_Air 308 296 240 216 215 0.917107
+   Features, One exact/TP/predicted, Pool exact/TP/predicted 728 151 420 441 202 479 503
+Timely pair | n, LEDD-MS dual, earlier-fit rolling dual
+(0, 0) 325 0 0
+(0, 1) 40 0 39
+(1, 0) 172 154 0
+(1, 1) 183 166 163
+LEDD excluding pilot 296 of 660
+chronological excluding pilot 189 of 660

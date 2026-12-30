@@ -1,0 +1,155 @@
+Fixed alarms. Non-mixtures
+         valid  current_twice  historical_twice  same_dual  dual
+panel                                                           
+replica    173              8                18        173   163
+stress      89              1                56         86    63
+weak        37              0                 0         37    35
+       valid  same_dual  dual
+kind                         
+mean      55         55    54
+pair      59         59    59
+scale     59         59    50
+Fixed alarms. Mixtures
+              valid  R_only  H_only  same_dual  joint  joint_region
+gap case                                                           
+6   mean          0       0       0          0      0             0
+    relation      0       0       0          0      0             0
+16  mean        215       7       0         62    194           185
+    relation    140       6       0         14    126            64
+Own alarms
+                     hit  both  strict
+panel      method                     
+additional Aligned    92    66      63
+           Rolling2   79    74       1
+           RollingH   79    62       0
+mix16      Aligned   355   320     320
+           Rolling2  157    21       1
+           RollingH  157   115       0
+mix6       Aligned     0     0       0
+           Rolling2  159    23       1
+           RollingH  159   119       4
+rep        Aligned   176   166     163
+           Rolling2  165   159       0
+           RollingH  165   151       0
+weak       Aligned    38    36      35
+           Rolling2   12    12       0
+           RollingH   12    12       0
+method               Aligned  Rolling2  RollingH
+panel      case                                 
+additional switch         66        74        62
+mix16      mean          194         8        55
+           relation      126        13        60
+mix6       mean            0         8        55
+           relation        0        15        64
+rep        mean           55        47        47
+           pair           60        55        55
+           scale          51        57        49
+weak       weak           36        12        12
+method   Aligned  Rolling2  RollingH
+context                             
+0_16          30        30        30
+0_8           29        30        30
+1_16           4         7         2
+1_8            3         7         0
+Rolling with two component readouts on mixtures
+              size  sum
+gap case               
+6   mean        88   77
+    relation    71   63
+16  mean        89   78
+    relation    68   57
+case
+mean     46
+pair     55
+scale    28
+weak     11
+Name: dual, dtype: int64
+Additional families 120 79 59
+additional pp and 95% limits -6.667 [-13.333   0.   ]
+mix16 pp and 95% limits 41.528 [38.056 44.861]
+mix6 pp and 95% limits -3.194 [-4.306 -2.083]
+rep pp and 95% limits 3.889 [-1.111  9.444]
+weak pp and 95% limits 40.0 [26.667 53.333]
+16 ['mean', 'relation'] delta and percentile limits in pp
+{'mean': 51.67, 'relation': 31.39} [[46.944 27.222]
+ [56.389 35.556]]
+Combined [38.056 44.861]
+6 ['mean', 'relation'] delta and percentile limits in pp
+{'mean': -2.22, 'relation': -4.17} [[-3.889 -6.111]
+ [-0.833 -2.5  ]]
+Combined [-4.306 -2.083]
+Short-gap renewal times {'[24]': 422, '[]': 296, '[23]': 2}
+Early renewal ranks [[1, 17], [23, 138]]
+Long-gap prior open, timely, dual [0, 355, 320]
+Provisional check only
+            n  alerts  dual
+case                       
+hold      360       0     0
+mean      360     178   132
+relation  360     129   119
+Table 10
+               dev     rep  mean  pair  scale  starts  repeat  active  second
+method                                                                       
+FisherOnly  0.7738  0.7894    37     6     60      94      16     205     103
+Full        0.9702  0.9861    56    60     60     225      47     523     176
+MaxOnly     0.9673  0.9906    57    60     60     227      46     515     177
+cut15       0.9716  0.9961    59    60     60     588     114    1490     179
+cut3        0.9702  0.9806    54    60     60     191      42     437     174
+noD         0.8002  0.8778    56     0     60     273      58     633     116
+noG         0.8780  0.9450    57    60     43      83      10     192     160
+noM         0.9256  0.7396    17    52     52     290      55     714     121
+noV         0.9008  0.9861    56    60     60     159      36     359     176
+ J    dev    rep  starts  blocks  repeat  candidates  rank1  active
+ 3 0.9702 0.9806     191  150000      42        3481   3349     437
+ 6 0.9702 0.9861     208  150000      46        3729   3349     479
+ 7 0.9702 0.9861     225  150000      47        3929   3349     523
+ 8 0.9702 0.9867     249  150000      51        4142   3349     583
+ 9 0.9742 0.9867     277  150000      56        4441   3349     643
+15 0.9716 0.9961     588  150000     114        7338   3337    1490
+Same views and readouts, earlier fit
+                   first  window  dual   U  active      n
+gap method                                               
+6   LEDD             720       0     0   6    5358  12240
+    chronological    718     155   134   2    2517  12240
+16  LEDD             720     355   320  14    5803  19440
+    chronological    718     223   202   8    2655  19440
+Excluding pilot
+method      LEDD  chronological
+context                        
+AR65          35             18
+asymmetric    93             69
+minority      17              7
+overlap       57             40
+t5            42             22
+three         52             33
+               size  sum
+method                  
+LEDD            660  296
+chronological   660  189
+balanced 216 {'hit': 184, '1': 108, '2': 127, 'S': 174}
+       hit   1   2   S
+case                  
+mean    58  42  54  53
+pair    66  64  65  63
+scale   60   2   8  58
+local 240 {'hit': 106, '1': 83, '2': 88, 'S': 89}
+          hit   1   2   S
+case                     
+mean       64  48  53  54
+relation   42  35  35  35
+         all_blocks  all_starts  any_after  repeat_after
+mode                                                    
+primary        8997          16         10             3
+retry          8997          12          8             3
+Rank 1 immediately before and at second onset, including controls 1080
+Primary and matched rolling by change type
+                            window  dual
+gap case     method                     
+6   mean     LEDD                0     0
+             chronological      93    80
+    relation LEDD                0     0
+             chronological      62    54
+16  mean     LEDD              215   194
+             chronological     137   125
+    relation LEDD              140   126
+             chronological      86    77

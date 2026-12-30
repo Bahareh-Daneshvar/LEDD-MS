@@ -1,0 +1,127 @@
+Common endpoints. Pooled scores count marker alignment.
+                               eligible  matches  starts   score
+dataset m   rule      method                                    
+Dam     25  elapsed   ABCD           17        6      25  0.2857
+                      Fixed          17        0       1  0.0000
+                      LEDD           17        2       8  0.1600
+                      Rolling        17        0       0  0.0000
+            from_zero ABCD            9        2      25  0.1176
+                      Fixed           9        0       1  0.0000
+                      LEDD            9        2       8  0.2353
+                      Rolling         9        0       0  0.0000
+            native    ABCD           17        4      25  0.1905
+                      Fixed          17        0       1  0.0000
+                      LEDD           17        2       8  0.1600
+                      Rolling        17        0       0  0.0000
+            wide      ABCD           17       12      25  0.5714
+                      Fixed          17        0       1  0.0000
+                      LEDD           17        4       8  0.3200
+                      Rolling        17        0       0  0.0000
+HAPT    50  elapsed   ABCD          358      329    1362  0.3826
+                      Fixed         358       60     400  0.1583
+                      LEDD          358      216    1007  0.3165
+                      Rolling       358      234     829  0.3943
+            native    ABCD          358      282    1362  0.3279
+                      Fixed         358       41     400  0.1082
+                      LEDD          358      193    1007  0.2828
+                      Rolling       358      233     829  0.3926
+            wide      ABCD          358      331    1362  0.3849
+                      Fixed         358       63     400  0.1662
+                      LEDD          358      216    1007  0.3165
+                      Rolling       358      236     829  0.3976
+        100 elapsed   ABCD          358      320    1280  0.3907
+                      Fixed         358       58     134  0.2358
+                      LEDD          358      206     588  0.4355
+                      Rolling       358      303     554  0.6645
+            native    ABCD          358      313    1280  0.3822
+                      Fixed         358       58     134  0.2358
+                      LEDD          358      206     588  0.4355
+                      Rolling       358      303     554  0.6645
+            wide      ABCD          358      330    1280  0.4029
+                      Fixed         358       64     134  0.2602
+                      LEDD          358      230     588  0.4863
+                      Rolling       358      303     554  0.6645
+        250 elapsed   ABCD          309      269    1169  0.3640
+                      Fixed         309       13     152  0.0564
+                      LEDD          309       15     261  0.0526
+                      Rolling       309       27     197  0.1067
+            native    ABCD          309      276    1169  0.3735
+                      Fixed         309       76     152  0.3297
+                      LEDD          309       91     261  0.3193
+                      Rolling       309      174     197  0.6877
+            wide      ABCD          309      306    1169  0.4141
+                      Fixed         309       83     152  0.3601
+                      LEDD          309      111     261  0.3895
+                      Rolling       309      175     197  0.6917
+Insects 50  elapsed   ABCD            5        2       4  0.4444
+                      Fixed           5        1      43  0.0417
+                      LEDD            5        5      18  0.4348
+                      Rolling         5        3       6  0.5455
+            native    ABCD            5        0       4  0.0000
+                      Fixed           5        0      43  0.0000
+                      LEDD            5        4      18  0.3478
+                      Rolling         5        3       6  0.5455
+            wide      ABCD            5        1       4  0.2222
+                      Fixed           5        0      43  0.0000
+                      LEDD            5        5      18  0.4348
+                      Rolling         5        3       6  0.5455
+        100 elapsed   ABCD            5        1       4  0.2222
+                      Fixed           5        1      10  0.1333
+                      LEDD            5        4      10  0.5333
+                      Rolling         5        4       9  0.5714
+            native    ABCD            5        0       4  0.0000
+                      Fixed           5        0      10  0.0000
+                      LEDD            5        4      10  0.5333
+                      Rolling         5        4       9  0.5714
+            wide      ABCD            5        1       4  0.2222
+                      Fixed           5        1      10  0.1333
+                      LEDD            5        4      10  0.5333
+                      Rolling         5        4       9  0.5714
+        250 elapsed   ABCD            5        0       4  0.0000
+                      Fixed           5        0       2  0.0000
+                      LEDD            5        2       8  0.3077
+                      Rolling         5        4       6  0.7273
+            native    ABCD            5        0       4  0.0000
+                      Fixed           5        0       2  0.0000
+                      LEDD            5        2       8  0.3077
+                      Rolling         5        4       6  0.7273
+            wide      ABCD            5        2       4  0.4444
+                      Fixed           5        0       2  0.0000
+                      LEDD            5        2       8  0.3077
+                      Rolling         5        4       6  0.7273
+HAPT LEDD minus Rolling in pp, 95% paired participant interval [-27.53 -17.98]
+Same alarms, no preset count. Recent feature counts and dual exact recovery
+              targets  flagged  correct  dual
+case  method                                 
+mean  DF          120      123      109    38
+      LED         120      111      111    55
+pair  DF          120       37       27     0
+      LED         120      120      120    60
+scale DF          120      133      120    48
+      LED         120       42       42     6
+        targets  flagged  correct  dual
+method                                 
+DF          360      293      256    86
+LED         360      273      273   121
+Family 0 is Gaussian, 1 is heavy tailed. Recent and cumulative use known set sizes.
+               hit  recent  net  both
+kind method                          
+0    Aligned    59      59   59    59
+     Rolling2   60      60   60    60
+1    Aligned    33      32    7     7
+     Rolling2   19      14   16    14
+Gas time horizons, sums of archived counts
+                 markers  hits  starts
+method  seconds                       
+ABCD    7.5          723    27    1089
+        15.0         723    56    1089
+        30.0         723   326    1089
+        60.0         723   462    1089
+Rolling 7.5          723     1      54
+        15.0         723     2      54
+        30.0         723    41      54
+        60.0         723    46      54
+S       7.5          723     0       3
+        15.0         723     0       3
+        30.0         723     0       3
+        60.0         723     0       3

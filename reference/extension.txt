@@ -1,0 +1,12 @@
+Replication                  paths  timely  both
+method                              
+Matched rolling    180     145   139
+Roll+Readout       180     165   129
+Weak pair                  paths  timely  both
+method                              
+Matched rolling     60      25    25
+Roll+Readout        60      12    11
+Hold method
+Matched rolling    0
+Roll+Readout       0
+Name: window, dtype: int64

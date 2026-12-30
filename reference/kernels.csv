@@ -1,0 +1,505 @@
+seed,scenario,sha,events,n,method,times
+351000,icd3_local_mean_twoevent,4e7fd95021dea56b46097cf9e758405505781efaa5319a1fc9b81d53aa404ae9,"[12, 20]",20,MMD,"[15, 21]"
+351000,icd3_local_mean_twoevent,4e7fd95021dea56b46097cf9e758405505781efaa5319a1fc9b81d53aa404ae9,"[12, 20]",20,NEWMA_m,[13]
+351000,icd3_local_mean_twoevent,4e7fd95021dea56b46097cf9e758405505781efaa5319a1fc9b81d53aa404ae9,"[12, 20]",20,NEWMA_4m,[13]
+351000,icd3_local_cov_twoevent,6dc104e3812e5c8eb24ee180e0c3bc0e906c64b9b01e485660da5bedbbab4670,"[12, 21]",22,MMD,[22]
+351000,icd3_local_cov_twoevent,6dc104e3812e5c8eb24ee180e0c3bc0e906c64b9b01e485660da5bedbbab4670,"[12, 21]",22,NEWMA_m,[22]
+351000,icd3_local_cov_twoevent,6dc104e3812e5c8eb24ee180e0c3bc0e906c64b9b01e485660da5bedbbab4670,"[12, 21]",22,NEWMA_4m,[22]
+351000,synth_highdim_sparse_twoevent,37dd1922beebad2852d7f8f235b8cae724315c50ec5936e93e690a7f0a26dc65,"[14, 24]",24,MMD,"[15, 25, 29]"
+351000,synth_highdim_sparse_twoevent,37dd1922beebad2852d7f8f235b8cae724315c50ec5936e93e690a7f0a26dc65,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351000,synth_highdim_sparse_twoevent,37dd1922beebad2852d7f8f235b8cae724315c50ec5936e93e690a7f0a26dc65,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351000,synth_dependency_only_twoevent,6e9fb88b1bce80f3ea91e4ce680756711f296a724008d12eeafd237a710b2a2b,"[12, 20]",20,MMD,[]
+351000,synth_dependency_only_twoevent,6e9fb88b1bce80f3ea91e4ce680756711f296a724008d12eeafd237a710b2a2b,"[12, 20]",20,NEWMA_m,[22]
+351000,synth_dependency_only_twoevent,6e9fb88b1bce80f3ea91e4ce680756711f296a724008d12eeafd237a710b2a2b,"[12, 20]",20,NEWMA_4m,[22]
+351000,synth_cluster_local_corr_twoevent,5b8f50ebdb2bc02970c909bb2c02739cfde581ab9961f98d5f5649dd93e23312,"[12, 22]",24,MMD,[]
+351000,synth_cluster_local_corr_twoevent,5b8f50ebdb2bc02970c909bb2c02739cfde581ab9961f98d5f5649dd93e23312,"[12, 22]",24,NEWMA_m,[]
+351000,synth_cluster_local_corr_twoevent,5b8f50ebdb2bc02970c909bb2c02739cfde581ab9961f98d5f5649dd93e23312,"[12, 22]",24,NEWMA_4m,[]
+351000,synth_small_cluster_imbalance_twoevent,cf877240e5a4805806ff482c0198ab5feebeae334dd2b95e266f4397fb5bd58d,"[13, 22]",22,MMD,[27]
+351000,synth_small_cluster_imbalance_twoevent,cf877240e5a4805806ff482c0198ab5feebeae334dd2b95e266f4397fb5bd58d,"[13, 22]",22,NEWMA_m,[]
+351000,synth_small_cluster_imbalance_twoevent,cf877240e5a4805806ff482c0198ab5feebeae334dd2b95e266f4397fb5bd58d,"[13, 22]",22,NEWMA_4m,[]
+351000,synth_recurrent_local_twoevent,f783b2f43f9431a9ff7d0b0aba18c70a256957386dbec26cbad79447f9a056cd,"[12, 20]",22,MMD,[]
+351000,synth_recurrent_local_twoevent,f783b2f43f9431a9ff7d0b0aba18c70a256957386dbec26cbad79447f9a056cd,"[12, 20]",22,NEWMA_m,"[13, 21, 26]"
+351000,synth_recurrent_local_twoevent,f783b2f43f9431a9ff7d0b0aba18c70a256957386dbec26cbad79447f9a056cd,"[12, 20]",22,NEWMA_4m,"[13, 21, 26]"
+351000,synth_mixed_local_global_twoevent,8259876898138576ec944c639773fdc803579275c94509986c2a1a507248aa92,"[12, 21]",22,MMD,"[13, 22]"
+351000,synth_mixed_local_global_twoevent,8259876898138576ec944c639773fdc803579275c94509986c2a1a507248aa92,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351000,synth_mixed_local_global_twoevent,8259876898138576ec944c639773fdc803579275c94509986c2a1a507248aa92,"[12, 21]",22,NEWMA_4m,[13]
+351000,synth_heavytail_local_twoevent,74c48f379ea184fab78a22a5812fa244123f39c920d03c27cae6497a567e131c,"[12, 20]",20,MMD,[]
+351000,synth_heavytail_local_twoevent,74c48f379ea184fab78a22a5812fa244123f39c920d03c27cae6497a567e131c,"[12, 20]",20,NEWMA_m,[13]
+351000,synth_heavytail_local_twoevent,74c48f379ea184fab78a22a5812fa244123f39c920d03c27cae6497a567e131c,"[12, 20]",20,NEWMA_4m,[13]
+351000,gradual_clustered_gaussian_twoevent,9cc93de98be805d1a20296127a7a5c8bad71673720851d8f5dd00507a44336eb,"[12, 24]",26,MMD,[25]
+351000,gradual_clustered_gaussian_twoevent,9cc93de98be805d1a20296127a7a5c8bad71673720851d8f5dd00507a44336eb,"[12, 24]",26,NEWMA_m,[25]
+351000,gradual_clustered_gaussian_twoevent,9cc93de98be805d1a20296127a7a5c8bad71673720851d8f5dd00507a44336eb,"[12, 24]",26,NEWMA_4m,[25]
+351000,gas_sensor16_balanced_twoevent,b00ea8c58e43c3eb7e5c895e1a5d4574d50eea76c581be308fc93e7516265e45,"[18, 29]",30,MMD,[]
+351000,gas_sensor16_balanced_twoevent,b00ea8c58e43c3eb7e5c895e1a5d4574d50eea76c581be308fc93e7516265e45,"[18, 29]",30,NEWMA_m,[]
+351000,gas_sensor16_balanced_twoevent,b00ea8c58e43c3eb7e5c895e1a5d4574d50eea76c581be308fc93e7516265e45,"[18, 29]",30,NEWMA_4m,[]
+351000,airquality_sensor_localized_twoevent,9d252b5f58b52d62c3ac0febcf72db061325825c0635a073e5d4d5e30ec468d2,"[15, 24]",21,MMD,[16]
+351000,airquality_sensor_localized_twoevent,9d252b5f58b52d62c3ac0febcf72db061325825c0635a073e5d4d5e30ec468d2,"[15, 24]",21,NEWMA_m,"[16, 25]"
+351000,airquality_sensor_localized_twoevent,9d252b5f58b52d62c3ac0febcf72db061325825c0635a073e5d4d5e30ec468d2,"[15, 24]",21,NEWMA_4m,"[16, 25]"
+351037,icd3_local_mean_twoevent,07255be04ca154ec8d381289d9e3d829d5f4481d464f35764216c80671a84fd3,"[12, 20]",20,MMD,[21]
+351037,icd3_local_mean_twoevent,07255be04ca154ec8d381289d9e3d829d5f4481d464f35764216c80671a84fd3,"[12, 20]",20,NEWMA_m,"[14, 22]"
+351037,icd3_local_mean_twoevent,07255be04ca154ec8d381289d9e3d829d5f4481d464f35764216c80671a84fd3,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351037,icd3_local_cov_twoevent,3362ab9dd9189b81b1e52fc236ec0d200706f9e50fe4bd5a1ccf812568ff0649,"[12, 21]",22,MMD,[26]
+351037,icd3_local_cov_twoevent,3362ab9dd9189b81b1e52fc236ec0d200706f9e50fe4bd5a1ccf812568ff0649,"[12, 21]",22,NEWMA_m,[22]
+351037,icd3_local_cov_twoevent,3362ab9dd9189b81b1e52fc236ec0d200706f9e50fe4bd5a1ccf812568ff0649,"[12, 21]",22,NEWMA_4m,[22]
+351037,synth_highdim_sparse_twoevent,8a64829e82055e2925c20e06f0390218d7371a12510ee69501f4d62f49a81d36,"[14, 24]",24,MMD,"[15, 19, 25]"
+351037,synth_highdim_sparse_twoevent,8a64829e82055e2925c20e06f0390218d7371a12510ee69501f4d62f49a81d36,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351037,synth_highdim_sparse_twoevent,8a64829e82055e2925c20e06f0390218d7371a12510ee69501f4d62f49a81d36,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351037,synth_dependency_only_twoevent,3cb1cd718b3dea98347a4fff0203981759ad6d989cc5a114e9abab233e271e9c,"[12, 20]",20,MMD,[]
+351037,synth_dependency_only_twoevent,3cb1cd718b3dea98347a4fff0203981759ad6d989cc5a114e9abab233e271e9c,"[12, 20]",20,NEWMA_m,"[14, 22]"
+351037,synth_dependency_only_twoevent,3cb1cd718b3dea98347a4fff0203981759ad6d989cc5a114e9abab233e271e9c,"[12, 20]",20,NEWMA_4m,[22]
+351037,synth_cluster_local_corr_twoevent,f03a7bfe857de6f03bd4b40236450553578a31156e800d3f85681acfaf6d5757,"[12, 22]",24,MMD,[]
+351037,synth_cluster_local_corr_twoevent,f03a7bfe857de6f03bd4b40236450553578a31156e800d3f85681acfaf6d5757,"[12, 22]",24,NEWMA_m,[]
+351037,synth_cluster_local_corr_twoevent,f03a7bfe857de6f03bd4b40236450553578a31156e800d3f85681acfaf6d5757,"[12, 22]",24,NEWMA_4m,[]
+351037,synth_small_cluster_imbalance_twoevent,ba18b8ba12fc48d246a5a146a215a837cf308febd7dd2ee74258645b3c41291f,"[13, 22]",22,MMD,[18]
+351037,synth_small_cluster_imbalance_twoevent,ba18b8ba12fc48d246a5a146a215a837cf308febd7dd2ee74258645b3c41291f,"[13, 22]",22,NEWMA_m,[]
+351037,synth_small_cluster_imbalance_twoevent,ba18b8ba12fc48d246a5a146a215a837cf308febd7dd2ee74258645b3c41291f,"[13, 22]",22,NEWMA_4m,[]
+351037,synth_recurrent_local_twoevent,f7b59001bbd29be63fc3b458198d9bc60866b565596f38b815fd42094da5fb31,"[12, 20]",22,MMD,"[13, 21]"
+351037,synth_recurrent_local_twoevent,f7b59001bbd29be63fc3b458198d9bc60866b565596f38b815fd42094da5fb31,"[12, 20]",22,NEWMA_m,"[13, 22]"
+351037,synth_recurrent_local_twoevent,f7b59001bbd29be63fc3b458198d9bc60866b565596f38b815fd42094da5fb31,"[12, 20]",22,NEWMA_4m,[13]
+351037,synth_mixed_local_global_twoevent,4704282557ff57184c4b05e92be1a4df9b55bb0d48c3ec632919780bb39dc48c,"[12, 21]",22,MMD,"[13, 22]"
+351037,synth_mixed_local_global_twoevent,4704282557ff57184c4b05e92be1a4df9b55bb0d48c3ec632919780bb39dc48c,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351037,synth_mixed_local_global_twoevent,4704282557ff57184c4b05e92be1a4df9b55bb0d48c3ec632919780bb39dc48c,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351037,synth_heavytail_local_twoevent,f28b47fff3d212f9ad90d67b03b3acefa0aa7d1f61f6416c4ee492633e379425,"[12, 20]",20,MMD,[]
+351037,synth_heavytail_local_twoevent,f28b47fff3d212f9ad90d67b03b3acefa0aa7d1f61f6416c4ee492633e379425,"[12, 20]",20,NEWMA_m,[13]
+351037,synth_heavytail_local_twoevent,f28b47fff3d212f9ad90d67b03b3acefa0aa7d1f61f6416c4ee492633e379425,"[12, 20]",20,NEWMA_4m,[13]
+351037,gradual_clustered_gaussian_twoevent,f56bdb142686fa8019bd744b6c6b80840cd7d90a2efd1bf5e4e0f2e7313fe16c,"[12, 24]",26,MMD,"[20, 25]"
+351037,gradual_clustered_gaussian_twoevent,f56bdb142686fa8019bd744b6c6b80840cd7d90a2efd1bf5e4e0f2e7313fe16c,"[12, 24]",26,NEWMA_m,[17]
+351037,gradual_clustered_gaussian_twoevent,f56bdb142686fa8019bd744b6c6b80840cd7d90a2efd1bf5e4e0f2e7313fe16c,"[12, 24]",26,NEWMA_4m,[17]
+351037,gas_sensor16_balanced_twoevent,ad4bb8bd1703f8f66ed55ea2f876922375fa15a2dcf636ebdb9759ecd7844189,"[18, 29]",30,MMD,[]
+351037,gas_sensor16_balanced_twoevent,ad4bb8bd1703f8f66ed55ea2f876922375fa15a2dcf636ebdb9759ecd7844189,"[18, 29]",30,NEWMA_m,[]
+351037,gas_sensor16_balanced_twoevent,ad4bb8bd1703f8f66ed55ea2f876922375fa15a2dcf636ebdb9759ecd7844189,"[18, 29]",30,NEWMA_4m,[]
+351037,airquality_sensor_localized_twoevent,ccfee0fd80df60652617463ff3c0d3ed49fd485601c1c0cdd482858cb973263e,"[15, 24]",21,MMD,[25]
+351037,airquality_sensor_localized_twoevent,ccfee0fd80df60652617463ff3c0d3ed49fd485601c1c0cdd482858cb973263e,"[15, 24]",21,NEWMA_m,[25]
+351037,airquality_sensor_localized_twoevent,ccfee0fd80df60652617463ff3c0d3ed49fd485601c1c0cdd482858cb973263e,"[15, 24]",21,NEWMA_4m,"[16, 25]"
+351074,icd3_local_mean_twoevent,8bf7429c4d9062a1b95cbcdd2476a33625b82138f63df3166f706028708d1602,"[12, 20]",20,MMD,[21]
+351074,icd3_local_mean_twoevent,8bf7429c4d9062a1b95cbcdd2476a33625b82138f63df3166f706028708d1602,"[12, 20]",20,NEWMA_m,"[14, 21]"
+351074,icd3_local_mean_twoevent,8bf7429c4d9062a1b95cbcdd2476a33625b82138f63df3166f706028708d1602,"[12, 20]",20,NEWMA_4m,"[14, 21]"
+351074,icd3_local_cov_twoevent,dbbe1c6de84824a36d6bd498ef19510b86f3078626717d4af3292b75806a6716,"[12, 21]",22,MMD,[22]
+351074,icd3_local_cov_twoevent,dbbe1c6de84824a36d6bd498ef19510b86f3078626717d4af3292b75806a6716,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351074,icd3_local_cov_twoevent,dbbe1c6de84824a36d6bd498ef19510b86f3078626717d4af3292b75806a6716,"[12, 21]",22,NEWMA_4m,[22]
+351074,synth_highdim_sparse_twoevent,6eb591fcb9fe1bdc8706903c3f545b0300f7932e8f3ad5ac29e8335cc15ff0c2,"[14, 24]",24,MMD,"[15, 19, 25]"
+351074,synth_highdim_sparse_twoevent,6eb591fcb9fe1bdc8706903c3f545b0300f7932e8f3ad5ac29e8335cc15ff0c2,"[14, 24]",24,NEWMA_m,"[15, 26]"
+351074,synth_highdim_sparse_twoevent,6eb591fcb9fe1bdc8706903c3f545b0300f7932e8f3ad5ac29e8335cc15ff0c2,"[14, 24]",24,NEWMA_4m,"[15, 26]"
+351074,synth_dependency_only_twoevent,390745f9719b702024ea73b99ed8acc3687e462b01c60b294e5e97c2620fd7cb,"[12, 20]",20,MMD,[]
+351074,synth_dependency_only_twoevent,390745f9719b702024ea73b99ed8acc3687e462b01c60b294e5e97c2620fd7cb,"[12, 20]",20,NEWMA_m,[]
+351074,synth_dependency_only_twoevent,390745f9719b702024ea73b99ed8acc3687e462b01c60b294e5e97c2620fd7cb,"[12, 20]",20,NEWMA_4m,[]
+351074,synth_cluster_local_corr_twoevent,06600a40c37d755894cf757fe042d1fe28e4aeabeae78710077930d953a254dd,"[12, 22]",24,MMD,[]
+351074,synth_cluster_local_corr_twoevent,06600a40c37d755894cf757fe042d1fe28e4aeabeae78710077930d953a254dd,"[12, 22]",24,NEWMA_m,[]
+351074,synth_cluster_local_corr_twoevent,06600a40c37d755894cf757fe042d1fe28e4aeabeae78710077930d953a254dd,"[12, 22]",24,NEWMA_4m,[]
+351074,synth_small_cluster_imbalance_twoevent,ae0ba07e53ae3ebdb8c5f5033a1010a6c94df426873ed795868ac8b5d1759350,"[13, 22]",22,MMD,[]
+351074,synth_small_cluster_imbalance_twoevent,ae0ba07e53ae3ebdb8c5f5033a1010a6c94df426873ed795868ac8b5d1759350,"[13, 22]",22,NEWMA_m,[]
+351074,synth_small_cluster_imbalance_twoevent,ae0ba07e53ae3ebdb8c5f5033a1010a6c94df426873ed795868ac8b5d1759350,"[13, 22]",22,NEWMA_4m,[]
+351074,synth_recurrent_local_twoevent,620624299ae1f4707dbbb3f2a991d449179a7501b7e296824bd8a09f7502e924,"[12, 20]",22,MMD,"[16, 23]"
+351074,synth_recurrent_local_twoevent,620624299ae1f4707dbbb3f2a991d449179a7501b7e296824bd8a09f7502e924,"[12, 20]",22,NEWMA_m,"[13, 21]"
+351074,synth_recurrent_local_twoevent,620624299ae1f4707dbbb3f2a991d449179a7501b7e296824bd8a09f7502e924,"[12, 20]",22,NEWMA_4m,"[13, 21]"
+351074,synth_mixed_local_global_twoevent,9b948d5b79ffb49b2944f7f6e072cbdfcd8e4bec2a5c560ab68b6e98d50741c8,"[12, 21]",22,MMD,"[13, 22]"
+351074,synth_mixed_local_global_twoevent,9b948d5b79ffb49b2944f7f6e072cbdfcd8e4bec2a5c560ab68b6e98d50741c8,"[12, 21]",22,NEWMA_m,"[13, 21]"
+351074,synth_mixed_local_global_twoevent,9b948d5b79ffb49b2944f7f6e072cbdfcd8e4bec2a5c560ab68b6e98d50741c8,"[12, 21]",22,NEWMA_4m,"[13, 21]"
+351074,synth_heavytail_local_twoevent,2a8e00a48113f02e233284dfb739c37d6ee6b1da0e4293b93ad4985c3f83151e,"[12, 20]",20,MMD,[]
+351074,synth_heavytail_local_twoevent,2a8e00a48113f02e233284dfb739c37d6ee6b1da0e4293b93ad4985c3f83151e,"[12, 20]",20,NEWMA_m,[13]
+351074,synth_heavytail_local_twoevent,2a8e00a48113f02e233284dfb739c37d6ee6b1da0e4293b93ad4985c3f83151e,"[12, 20]",20,NEWMA_4m,[13]
+351074,gradual_clustered_gaussian_twoevent,48d490022f238d3fec32de289aebf2e777c486ea8adc05e35b636059fa1e7f46,"[12, 24]",26,MMD,[25]
+351074,gradual_clustered_gaussian_twoevent,48d490022f238d3fec32de289aebf2e777c486ea8adc05e35b636059fa1e7f46,"[12, 24]",26,NEWMA_m,"[14, 25]"
+351074,gradual_clustered_gaussian_twoevent,48d490022f238d3fec32de289aebf2e777c486ea8adc05e35b636059fa1e7f46,"[12, 24]",26,NEWMA_4m,"[14, 25]"
+351074,gas_sensor16_balanced_twoevent,0b430790987fb9a983891177d55808e3ae0e0aa044b3eb085e720a6f296e3ad1,"[18, 29]",30,MMD,[]
+351074,gas_sensor16_balanced_twoevent,0b430790987fb9a983891177d55808e3ae0e0aa044b3eb085e720a6f296e3ad1,"[18, 29]",30,NEWMA_m,[]
+351074,gas_sensor16_balanced_twoevent,0b430790987fb9a983891177d55808e3ae0e0aa044b3eb085e720a6f296e3ad1,"[18, 29]",30,NEWMA_4m,[]
+351074,airquality_sensor_localized_twoevent,58fa55237927d4bbc27812d4ea876d88732a0b30c5faf73b71eb460e2cd5f37a,"[15, 24]",21,MMD,[25]
+351074,airquality_sensor_localized_twoevent,58fa55237927d4bbc27812d4ea876d88732a0b30c5faf73b71eb460e2cd5f37a,"[15, 24]",21,NEWMA_m,[]
+351074,airquality_sensor_localized_twoevent,58fa55237927d4bbc27812d4ea876d88732a0b30c5faf73b71eb460e2cd5f37a,"[15, 24]",21,NEWMA_4m,[]
+351111,icd3_local_mean_twoevent,3869108c00b116b4dd4101a42168a92c7d798c56297b92de25db010f42d6802c,"[12, 20]",20,MMD,"[13, 20]"
+351111,icd3_local_mean_twoevent,3869108c00b116b4dd4101a42168a92c7d798c56297b92de25db010f42d6802c,"[12, 20]",20,NEWMA_m,"[13, 21]"
+351111,icd3_local_mean_twoevent,3869108c00b116b4dd4101a42168a92c7d798c56297b92de25db010f42d6802c,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351111,icd3_local_cov_twoevent,37da318300b08559a0c02c74b002d00a5c7cac39a98d7557c4570caac434e077,"[12, 21]",22,MMD,[]
+351111,icd3_local_cov_twoevent,37da318300b08559a0c02c74b002d00a5c7cac39a98d7557c4570caac434e077,"[12, 21]",22,NEWMA_m,[23]
+351111,icd3_local_cov_twoevent,37da318300b08559a0c02c74b002d00a5c7cac39a98d7557c4570caac434e077,"[12, 21]",22,NEWMA_4m,[23]
+351111,synth_highdim_sparse_twoevent,71c00ec16d966389fe4d5f567f0453d1635de98ba084aab2449b86de5217b01f,"[14, 24]",24,MMD,"[15, 19, 25]"
+351111,synth_highdim_sparse_twoevent,71c00ec16d966389fe4d5f567f0453d1635de98ba084aab2449b86de5217b01f,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351111,synth_highdim_sparse_twoevent,71c00ec16d966389fe4d5f567f0453d1635de98ba084aab2449b86de5217b01f,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351111,synth_dependency_only_twoevent,2000641e5eca177cf55f105933badbcc2e3aaa10c6931acb0230f54289e068be,"[12, 20]",20,MMD,[]
+351111,synth_dependency_only_twoevent,2000641e5eca177cf55f105933badbcc2e3aaa10c6931acb0230f54289e068be,"[12, 20]",20,NEWMA_m,[]
+351111,synth_dependency_only_twoevent,2000641e5eca177cf55f105933badbcc2e3aaa10c6931acb0230f54289e068be,"[12, 20]",20,NEWMA_4m,[]
+351111,synth_cluster_local_corr_twoevent,960383a269dfbb9fffb96642d5d6c894c601eed9d6bd23bc7ae4bbc14acd366f,"[12, 22]",24,MMD,[]
+351111,synth_cluster_local_corr_twoevent,960383a269dfbb9fffb96642d5d6c894c601eed9d6bd23bc7ae4bbc14acd366f,"[12, 22]",24,NEWMA_m,[]
+351111,synth_cluster_local_corr_twoevent,960383a269dfbb9fffb96642d5d6c894c601eed9d6bd23bc7ae4bbc14acd366f,"[12, 22]",24,NEWMA_4m,[]
+351111,synth_small_cluster_imbalance_twoevent,eeaff0dbbd8aafbfef2836218739222dc294b037cc660939558ef6d874b42c88,"[13, 22]",22,MMD,[]
+351111,synth_small_cluster_imbalance_twoevent,eeaff0dbbd8aafbfef2836218739222dc294b037cc660939558ef6d874b42c88,"[13, 22]",22,NEWMA_m,[]
+351111,synth_small_cluster_imbalance_twoevent,eeaff0dbbd8aafbfef2836218739222dc294b037cc660939558ef6d874b42c88,"[13, 22]",22,NEWMA_4m,[]
+351111,synth_recurrent_local_twoevent,18a2160666c95e5207caf7a28dd95da73cb8612f4e57e25720087683b6c2b0a3,"[12, 20]",22,MMD,[13]
+351111,synth_recurrent_local_twoevent,18a2160666c95e5207caf7a28dd95da73cb8612f4e57e25720087683b6c2b0a3,"[12, 20]",22,NEWMA_m,[13]
+351111,synth_recurrent_local_twoevent,18a2160666c95e5207caf7a28dd95da73cb8612f4e57e25720087683b6c2b0a3,"[12, 20]",22,NEWMA_4m,[13]
+351111,synth_mixed_local_global_twoevent,231c440ae826a0b1fe224c591f98aa06fec08230f538581c98f87569f9750a32,"[12, 21]",22,MMD,"[13, 22]"
+351111,synth_mixed_local_global_twoevent,231c440ae826a0b1fe224c591f98aa06fec08230f538581c98f87569f9750a32,"[12, 21]",22,NEWMA_m,[13]
+351111,synth_mixed_local_global_twoevent,231c440ae826a0b1fe224c591f98aa06fec08230f538581c98f87569f9750a32,"[12, 21]",22,NEWMA_4m,[13]
+351111,synth_heavytail_local_twoevent,6ca6c3310f37893010e734d830e8f21356d835681875ea02a7b8ad3fd9454e53,"[12, 20]",20,MMD,[]
+351111,synth_heavytail_local_twoevent,6ca6c3310f37893010e734d830e8f21356d835681875ea02a7b8ad3fd9454e53,"[12, 20]",20,NEWMA_m,[13]
+351111,synth_heavytail_local_twoevent,6ca6c3310f37893010e734d830e8f21356d835681875ea02a7b8ad3fd9454e53,"[12, 20]",20,NEWMA_4m,[13]
+351111,gradual_clustered_gaussian_twoevent,1ba1579032e66cbeaba402efc635a59e5f90d695b0b285ce0c09229b5888ea6b,"[12, 24]",26,MMD,[25]
+351111,gradual_clustered_gaussian_twoevent,1ba1579032e66cbeaba402efc635a59e5f90d695b0b285ce0c09229b5888ea6b,"[12, 24]",26,NEWMA_m,"[15, 25]"
+351111,gradual_clustered_gaussian_twoevent,1ba1579032e66cbeaba402efc635a59e5f90d695b0b285ce0c09229b5888ea6b,"[12, 24]",26,NEWMA_4m,[15]
+351111,gas_sensor16_balanced_twoevent,b700a5db68fdcc95125eb6541168e99562bb9cada39f1eb152a0a0200d71edd6,"[18, 29]",30,MMD,[]
+351111,gas_sensor16_balanced_twoevent,b700a5db68fdcc95125eb6541168e99562bb9cada39f1eb152a0a0200d71edd6,"[18, 29]",30,NEWMA_m,[]
+351111,gas_sensor16_balanced_twoevent,b700a5db68fdcc95125eb6541168e99562bb9cada39f1eb152a0a0200d71edd6,"[18, 29]",30,NEWMA_4m,[]
+351111,airquality_sensor_localized_twoevent,32daccc0c9d37c5f2ae4dad1f992c8e16078c98e6bab174118d0efe8e268fb1c,"[15, 24]",21,MMD,[25]
+351111,airquality_sensor_localized_twoevent,32daccc0c9d37c5f2ae4dad1f992c8e16078c98e6bab174118d0efe8e268fb1c,"[15, 24]",21,NEWMA_m,[25]
+351111,airquality_sensor_localized_twoevent,32daccc0c9d37c5f2ae4dad1f992c8e16078c98e6bab174118d0efe8e268fb1c,"[15, 24]",21,NEWMA_4m,"[16, 25]"
+351148,icd3_local_mean_twoevent,6057a01f7d59184f66ca06c527b5fad55de711fd7ff43aa77f14bdb6c6988c95,"[12, 20]",20,MMD,[13]
+351148,icd3_local_mean_twoevent,6057a01f7d59184f66ca06c527b5fad55de711fd7ff43aa77f14bdb6c6988c95,"[12, 20]",20,NEWMA_m,"[13, 21]"
+351148,icd3_local_mean_twoevent,6057a01f7d59184f66ca06c527b5fad55de711fd7ff43aa77f14bdb6c6988c95,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351148,icd3_local_cov_twoevent,fa3ddaa461abe6179f0e68d1e0bb8b4d3c438d8d1b33a0667c39604d392a59b5,"[12, 21]",22,MMD,"[22, 26]"
+351148,icd3_local_cov_twoevent,fa3ddaa461abe6179f0e68d1e0bb8b4d3c438d8d1b33a0667c39604d392a59b5,"[12, 21]",22,NEWMA_m,[22]
+351148,icd3_local_cov_twoevent,fa3ddaa461abe6179f0e68d1e0bb8b4d3c438d8d1b33a0667c39604d392a59b5,"[12, 21]",22,NEWMA_4m,[22]
+351148,synth_highdim_sparse_twoevent,ed4c2b53b6592138e9c2ee7b1a858a7c32040fd0f6a345f0db206fc7bd70a5fb,"[14, 24]",24,MMD,"[15, 25]"
+351148,synth_highdim_sparse_twoevent,ed4c2b53b6592138e9c2ee7b1a858a7c32040fd0f6a345f0db206fc7bd70a5fb,"[14, 24]",24,NEWMA_m,"[15, 22]"
+351148,synth_highdim_sparse_twoevent,ed4c2b53b6592138e9c2ee7b1a858a7c32040fd0f6a345f0db206fc7bd70a5fb,"[14, 24]",24,NEWMA_4m,"[15, 22]"
+351148,synth_dependency_only_twoevent,7f652f5bfa1daee615a0f78124481b7cb453815aca0ff9f81fdd163567350f47,"[12, 20]",20,MMD,[]
+351148,synth_dependency_only_twoevent,7f652f5bfa1daee615a0f78124481b7cb453815aca0ff9f81fdd163567350f47,"[12, 20]",20,NEWMA_m,[]
+351148,synth_dependency_only_twoevent,7f652f5bfa1daee615a0f78124481b7cb453815aca0ff9f81fdd163567350f47,"[12, 20]",20,NEWMA_4m,[]
+351148,synth_cluster_local_corr_twoevent,4be6a5d8f67bc56d6e660fdf89f1df76a7eaae50ce2fceb3c0666701225137f8,"[12, 22]",24,MMD,[]
+351148,synth_cluster_local_corr_twoevent,4be6a5d8f67bc56d6e660fdf89f1df76a7eaae50ce2fceb3c0666701225137f8,"[12, 22]",24,NEWMA_m,[]
+351148,synth_cluster_local_corr_twoevent,4be6a5d8f67bc56d6e660fdf89f1df76a7eaae50ce2fceb3c0666701225137f8,"[12, 22]",24,NEWMA_4m,[]
+351148,synth_small_cluster_imbalance_twoevent,49cafcbf352d2df1841372d13a4ef687b2107f2bd93a7f40a17eaccf78d337e3,"[13, 22]",22,MMD,[]
+351148,synth_small_cluster_imbalance_twoevent,49cafcbf352d2df1841372d13a4ef687b2107f2bd93a7f40a17eaccf78d337e3,"[13, 22]",22,NEWMA_m,[]
+351148,synth_small_cluster_imbalance_twoevent,49cafcbf352d2df1841372d13a4ef687b2107f2bd93a7f40a17eaccf78d337e3,"[13, 22]",22,NEWMA_4m,[]
+351148,synth_recurrent_local_twoevent,e13262bf4adfba3ba10dda0bc6b8b8a878c5c06f8440de0b4a87720ad644dde3,"[12, 20]",22,MMD,[]
+351148,synth_recurrent_local_twoevent,e13262bf4adfba3ba10dda0bc6b8b8a878c5c06f8440de0b4a87720ad644dde3,"[12, 20]",22,NEWMA_m,[18]
+351148,synth_recurrent_local_twoevent,e13262bf4adfba3ba10dda0bc6b8b8a878c5c06f8440de0b4a87720ad644dde3,"[12, 20]",22,NEWMA_4m,[18]
+351148,synth_mixed_local_global_twoevent,050f162897905d033a73d714e21840601095dcbfabda2305d78882ce82e052ab,"[12, 21]",22,MMD,"[13, 22]"
+351148,synth_mixed_local_global_twoevent,050f162897905d033a73d714e21840601095dcbfabda2305d78882ce82e052ab,"[12, 21]",22,NEWMA_m,[13]
+351148,synth_mixed_local_global_twoevent,050f162897905d033a73d714e21840601095dcbfabda2305d78882ce82e052ab,"[12, 21]",22,NEWMA_4m,[13]
+351148,synth_heavytail_local_twoevent,716cad002cd896aa02a3c2e83bbcdb5849f5e923450cf5947c657ad9d9f8d32b,"[12, 20]",20,MMD,[]
+351148,synth_heavytail_local_twoevent,716cad002cd896aa02a3c2e83bbcdb5849f5e923450cf5947c657ad9d9f8d32b,"[12, 20]",20,NEWMA_m,[13]
+351148,synth_heavytail_local_twoevent,716cad002cd896aa02a3c2e83bbcdb5849f5e923450cf5947c657ad9d9f8d32b,"[12, 20]",20,NEWMA_4m,[13]
+351148,gradual_clustered_gaussian_twoevent,e452094f230dfad2d17a2de8d724037e986375404c7fd0d4e33fc1b9dbb8cb5b,"[12, 24]",26,MMD,[25]
+351148,gradual_clustered_gaussian_twoevent,e452094f230dfad2d17a2de8d724037e986375404c7fd0d4e33fc1b9dbb8cb5b,"[12, 24]",26,NEWMA_m,"[18, 26]"
+351148,gradual_clustered_gaussian_twoevent,e452094f230dfad2d17a2de8d724037e986375404c7fd0d4e33fc1b9dbb8cb5b,"[12, 24]",26,NEWMA_4m,"[18, 22, 26]"
+351148,gas_sensor16_balanced_twoevent,35c1f01df394f3292e532bfc81435935df380932cdd431cc8b05e0741be4dffc,"[18, 29]",30,MMD,[]
+351148,gas_sensor16_balanced_twoevent,35c1f01df394f3292e532bfc81435935df380932cdd431cc8b05e0741be4dffc,"[18, 29]",30,NEWMA_m,[]
+351148,gas_sensor16_balanced_twoevent,35c1f01df394f3292e532bfc81435935df380932cdd431cc8b05e0741be4dffc,"[18, 29]",30,NEWMA_4m,[]
+351148,airquality_sensor_localized_twoevent,bfc67ff077f391d7a54a58d04a53962326986d07455b4d2bace33263e9435235,"[15, 24]",21,MMD,[]
+351148,airquality_sensor_localized_twoevent,bfc67ff077f391d7a54a58d04a53962326986d07455b4d2bace33263e9435235,"[15, 24]",21,NEWMA_m,[]
+351148,airquality_sensor_localized_twoevent,bfc67ff077f391d7a54a58d04a53962326986d07455b4d2bace33263e9435235,"[15, 24]",21,NEWMA_4m,[]
+351185,icd3_local_mean_twoevent,7c6193e9916cac0536558874ae6128df8662476393e463d0f9cfdcb159eac0ac,"[12, 20]",20,MMD,[]
+351185,icd3_local_mean_twoevent,7c6193e9916cac0536558874ae6128df8662476393e463d0f9cfdcb159eac0ac,"[12, 20]",20,NEWMA_m,[13]
+351185,icd3_local_mean_twoevent,7c6193e9916cac0536558874ae6128df8662476393e463d0f9cfdcb159eac0ac,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351185,icd3_local_cov_twoevent,272be0f8f2129fa281ecd23bf54e0c2f569a21255b68cae009ba7d08a6bdb773,"[12, 21]",22,MMD,[]
+351185,icd3_local_cov_twoevent,272be0f8f2129fa281ecd23bf54e0c2f569a21255b68cae009ba7d08a6bdb773,"[12, 21]",22,NEWMA_m,[22]
+351185,icd3_local_cov_twoevent,272be0f8f2129fa281ecd23bf54e0c2f569a21255b68cae009ba7d08a6bdb773,"[12, 21]",22,NEWMA_4m,[22]
+351185,synth_highdim_sparse_twoevent,0cebba8990dd95341ea1c48e6e23e2dc42aea598626d9029886fe1843e067129,"[14, 24]",24,MMD,"[19, 29]"
+351185,synth_highdim_sparse_twoevent,0cebba8990dd95341ea1c48e6e23e2dc42aea598626d9029886fe1843e067129,"[14, 24]",24,NEWMA_m,"[15, 26]"
+351185,synth_highdim_sparse_twoevent,0cebba8990dd95341ea1c48e6e23e2dc42aea598626d9029886fe1843e067129,"[14, 24]",24,NEWMA_4m,"[15, 26]"
+351185,synth_dependency_only_twoevent,c7e16e32c46a3d770536d99db7428c25a77c8c3fea89218b66015e26aa2640e4,"[12, 20]",20,MMD,[13]
+351185,synth_dependency_only_twoevent,c7e16e32c46a3d770536d99db7428c25a77c8c3fea89218b66015e26aa2640e4,"[12, 20]",20,NEWMA_m,[]
+351185,synth_dependency_only_twoevent,c7e16e32c46a3d770536d99db7428c25a77c8c3fea89218b66015e26aa2640e4,"[12, 20]",20,NEWMA_4m,[]
+351185,synth_cluster_local_corr_twoevent,ed8cf425b448ca91c14667694c5542f14c5f7406b1ecd68f859b02bc3e3af10e,"[12, 22]",24,MMD,[]
+351185,synth_cluster_local_corr_twoevent,ed8cf425b448ca91c14667694c5542f14c5f7406b1ecd68f859b02bc3e3af10e,"[12, 22]",24,NEWMA_m,[]
+351185,synth_cluster_local_corr_twoevent,ed8cf425b448ca91c14667694c5542f14c5f7406b1ecd68f859b02bc3e3af10e,"[12, 22]",24,NEWMA_4m,[]
+351185,synth_small_cluster_imbalance_twoevent,ceec768039d3a2cf2e0f0f5aeed0a265a52ed6710cc7c479d3b4662aed67d2d3,"[13, 22]",22,MMD,[]
+351185,synth_small_cluster_imbalance_twoevent,ceec768039d3a2cf2e0f0f5aeed0a265a52ed6710cc7c479d3b4662aed67d2d3,"[13, 22]",22,NEWMA_m,[]
+351185,synth_small_cluster_imbalance_twoevent,ceec768039d3a2cf2e0f0f5aeed0a265a52ed6710cc7c479d3b4662aed67d2d3,"[13, 22]",22,NEWMA_4m,[]
+351185,synth_recurrent_local_twoevent,eaf1356b4e5b6c1d771e44c5051589ea9eae117c3aaa6741a008d29d7ab7e326,"[12, 20]",22,MMD,[]
+351185,synth_recurrent_local_twoevent,eaf1356b4e5b6c1d771e44c5051589ea9eae117c3aaa6741a008d29d7ab7e326,"[12, 20]",22,NEWMA_m,[]
+351185,synth_recurrent_local_twoevent,eaf1356b4e5b6c1d771e44c5051589ea9eae117c3aaa6741a008d29d7ab7e326,"[12, 20]",22,NEWMA_4m,[]
+351185,synth_mixed_local_global_twoevent,d26a9b046ecd0b32f1f6ed2cf48b13f5d7a6baf192580336a4d30a02f19ce6e5,"[12, 21]",22,MMD,"[13, 22]"
+351185,synth_mixed_local_global_twoevent,d26a9b046ecd0b32f1f6ed2cf48b13f5d7a6baf192580336a4d30a02f19ce6e5,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351185,synth_mixed_local_global_twoevent,d26a9b046ecd0b32f1f6ed2cf48b13f5d7a6baf192580336a4d30a02f19ce6e5,"[12, 21]",22,NEWMA_4m,[13]
+351185,synth_heavytail_local_twoevent,96cc79d36a3bec399b2d06997377b9cbde05712c69216da7d13a62bd30872bd9,"[12, 20]",20,MMD,[]
+351185,synth_heavytail_local_twoevent,96cc79d36a3bec399b2d06997377b9cbde05712c69216da7d13a62bd30872bd9,"[12, 20]",20,NEWMA_m,[13]
+351185,synth_heavytail_local_twoevent,96cc79d36a3bec399b2d06997377b9cbde05712c69216da7d13a62bd30872bd9,"[12, 20]",20,NEWMA_4m,[13]
+351185,gradual_clustered_gaussian_twoevent,d3872ec65fe91b64e2076eb411ffed997119baee6e376153b1bf168f36580c92,"[12, 24]",26,MMD,"[20, 25]"
+351185,gradual_clustered_gaussian_twoevent,d3872ec65fe91b64e2076eb411ffed997119baee6e376153b1bf168f36580c92,"[12, 24]",26,NEWMA_m,[16]
+351185,gradual_clustered_gaussian_twoevent,d3872ec65fe91b64e2076eb411ffed997119baee6e376153b1bf168f36580c92,"[12, 24]",26,NEWMA_4m,[16]
+351185,gas_sensor16_balanced_twoevent,317f4ac9cc0c99d0da9c0f2b9a74280522e19503180cce7ebb37f9aa2b7fdfb3,"[18, 29]",30,MMD,[]
+351185,gas_sensor16_balanced_twoevent,317f4ac9cc0c99d0da9c0f2b9a74280522e19503180cce7ebb37f9aa2b7fdfb3,"[18, 29]",30,NEWMA_m,[]
+351185,gas_sensor16_balanced_twoevent,317f4ac9cc0c99d0da9c0f2b9a74280522e19503180cce7ebb37f9aa2b7fdfb3,"[18, 29]",30,NEWMA_4m,[]
+351185,airquality_sensor_localized_twoevent,384ff0daa34172f13f672fba460a2e8dbec49ccb603f180b06c26a7cb5175226,"[15, 24]",21,MMD,[]
+351185,airquality_sensor_localized_twoevent,384ff0daa34172f13f672fba460a2e8dbec49ccb603f180b06c26a7cb5175226,"[15, 24]",21,NEWMA_m,[17]
+351185,airquality_sensor_localized_twoevent,384ff0daa34172f13f672fba460a2e8dbec49ccb603f180b06c26a7cb5175226,"[15, 24]",21,NEWMA_4m,[17]
+351222,icd3_local_mean_twoevent,88cfcd5128069fc753903456209ef5c592e77b1fc3bd3e63c31508d45d3a85eb,"[12, 20]",20,MMD,[13]
+351222,icd3_local_mean_twoevent,88cfcd5128069fc753903456209ef5c592e77b1fc3bd3e63c31508d45d3a85eb,"[12, 20]",20,NEWMA_m,[13]
+351222,icd3_local_mean_twoevent,88cfcd5128069fc753903456209ef5c592e77b1fc3bd3e63c31508d45d3a85eb,"[12, 20]",20,NEWMA_4m,[13]
+351222,icd3_local_cov_twoevent,e7ee656c6cd81db44e19b3bba043d2374bad87ecd9d546dcd814273537602ce4,"[12, 21]",22,MMD,[22]
+351222,icd3_local_cov_twoevent,e7ee656c6cd81db44e19b3bba043d2374bad87ecd9d546dcd814273537602ce4,"[12, 21]",22,NEWMA_m,[22]
+351222,icd3_local_cov_twoevent,e7ee656c6cd81db44e19b3bba043d2374bad87ecd9d546dcd814273537602ce4,"[12, 21]",22,NEWMA_4m,[22]
+351222,synth_highdim_sparse_twoevent,512ff45276b8b1d5f32000859d3752b6e7201620996b2858bda566d61d69f1db,"[14, 24]",24,MMD,"[15, 25, 29]"
+351222,synth_highdim_sparse_twoevent,512ff45276b8b1d5f32000859d3752b6e7201620996b2858bda566d61d69f1db,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351222,synth_highdim_sparse_twoevent,512ff45276b8b1d5f32000859d3752b6e7201620996b2858bda566d61d69f1db,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351222,synth_dependency_only_twoevent,131c114ee30caa9d215a15b982bdcc5cc69fdd92d7a688172617bd37be950ace,"[12, 20]",20,MMD,[]
+351222,synth_dependency_only_twoevent,131c114ee30caa9d215a15b982bdcc5cc69fdd92d7a688172617bd37be950ace,"[12, 20]",20,NEWMA_m,[]
+351222,synth_dependency_only_twoevent,131c114ee30caa9d215a15b982bdcc5cc69fdd92d7a688172617bd37be950ace,"[12, 20]",20,NEWMA_4m,[]
+351222,synth_cluster_local_corr_twoevent,1d96901bbd83d07b985850c22a2e0388e74b4878a2a28fa927523230608a4a6d,"[12, 22]",24,MMD,[]
+351222,synth_cluster_local_corr_twoevent,1d96901bbd83d07b985850c22a2e0388e74b4878a2a28fa927523230608a4a6d,"[12, 22]",24,NEWMA_m,[]
+351222,synth_cluster_local_corr_twoevent,1d96901bbd83d07b985850c22a2e0388e74b4878a2a28fa927523230608a4a6d,"[12, 22]",24,NEWMA_4m,[]
+351222,synth_small_cluster_imbalance_twoevent,760f14747394e136349189fb5d92eab6a0de4f2f1e9a423f62fd90434b733c2f,"[13, 22]",22,MMD,[]
+351222,synth_small_cluster_imbalance_twoevent,760f14747394e136349189fb5d92eab6a0de4f2f1e9a423f62fd90434b733c2f,"[13, 22]",22,NEWMA_m,[]
+351222,synth_small_cluster_imbalance_twoevent,760f14747394e136349189fb5d92eab6a0de4f2f1e9a423f62fd90434b733c2f,"[13, 22]",22,NEWMA_4m,[]
+351222,synth_recurrent_local_twoevent,b63fb1117739cd6e5ef014c0bb36903da7b08b9ff6f40d48bf6c3b9fa05f1951,"[12, 20]",22,MMD,"[15, 21]"
+351222,synth_recurrent_local_twoevent,b63fb1117739cd6e5ef014c0bb36903da7b08b9ff6f40d48bf6c3b9fa05f1951,"[12, 20]",22,NEWMA_m,"[13, 21]"
+351222,synth_recurrent_local_twoevent,b63fb1117739cd6e5ef014c0bb36903da7b08b9ff6f40d48bf6c3b9fa05f1951,"[12, 20]",22,NEWMA_4m,"[13, 21]"
+351222,synth_mixed_local_global_twoevent,42c2bb27243a2a5b3266c5df76f741d13fcbff32da7804bb82c332eb6899e66f,"[12, 21]",22,MMD,"[13, 22]"
+351222,synth_mixed_local_global_twoevent,42c2bb27243a2a5b3266c5df76f741d13fcbff32da7804bb82c332eb6899e66f,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351222,synth_mixed_local_global_twoevent,42c2bb27243a2a5b3266c5df76f741d13fcbff32da7804bb82c332eb6899e66f,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351222,synth_heavytail_local_twoevent,52370d219705e7daba5f3570bc873c09ccbd9316210067929ceb026549c4bc5e,"[12, 20]",20,MMD,[]
+351222,synth_heavytail_local_twoevent,52370d219705e7daba5f3570bc873c09ccbd9316210067929ceb026549c4bc5e,"[12, 20]",20,NEWMA_m,[13]
+351222,synth_heavytail_local_twoevent,52370d219705e7daba5f3570bc873c09ccbd9316210067929ceb026549c4bc5e,"[12, 20]",20,NEWMA_4m,[13]
+351222,gradual_clustered_gaussian_twoevent,8fd6d02e0c6bbde271a3f41885fb020a5f7b70290766a5abd9a25474cfa4cf95,"[12, 24]",26,MMD,"[14, 25]"
+351222,gradual_clustered_gaussian_twoevent,8fd6d02e0c6bbde271a3f41885fb020a5f7b70290766a5abd9a25474cfa4cf95,"[12, 24]",26,NEWMA_m,[14]
+351222,gradual_clustered_gaussian_twoevent,8fd6d02e0c6bbde271a3f41885fb020a5f7b70290766a5abd9a25474cfa4cf95,"[12, 24]",26,NEWMA_4m,"[14, 25]"
+351222,gas_sensor16_balanced_twoevent,4b84a0657b95640af7b9be4a1e5162a7d320636798c7807c1d93b3a642f97266,"[18, 29]",30,MMD,[]
+351222,gas_sensor16_balanced_twoevent,4b84a0657b95640af7b9be4a1e5162a7d320636798c7807c1d93b3a642f97266,"[18, 29]",30,NEWMA_m,[]
+351222,gas_sensor16_balanced_twoevent,4b84a0657b95640af7b9be4a1e5162a7d320636798c7807c1d93b3a642f97266,"[18, 29]",30,NEWMA_4m,[]
+351222,airquality_sensor_localized_twoevent,2e1b9850e4684bd455fa8870a8cdeb8de066270fb555db673d6a98d6beed7858,"[15, 24]",21,MMD,[25]
+351222,airquality_sensor_localized_twoevent,2e1b9850e4684bd455fa8870a8cdeb8de066270fb555db673d6a98d6beed7858,"[15, 24]",21,NEWMA_m,"[16, 25]"
+351222,airquality_sensor_localized_twoevent,2e1b9850e4684bd455fa8870a8cdeb8de066270fb555db673d6a98d6beed7858,"[15, 24]",21,NEWMA_4m,"[16, 25]"
+351259,icd3_local_mean_twoevent,21f9bf53bdaaf9444375df652542a38fed60b0acf4e6f32e58bdf5d648b82ef3,"[12, 20]",20,MMD,[24]
+351259,icd3_local_mean_twoevent,21f9bf53bdaaf9444375df652542a38fed60b0acf4e6f32e58bdf5d648b82ef3,"[12, 20]",20,NEWMA_m,[21]
+351259,icd3_local_mean_twoevent,21f9bf53bdaaf9444375df652542a38fed60b0acf4e6f32e58bdf5d648b82ef3,"[12, 20]",20,NEWMA_4m,[21]
+351259,icd3_local_cov_twoevent,3e2cd069c93a3820f05b0479e508426d3a4b4651f8b83318a47d003b5d3b4bd8,"[12, 21]",22,MMD,"[12, 22]"
+351259,icd3_local_cov_twoevent,3e2cd069c93a3820f05b0479e508426d3a4b4651f8b83318a47d003b5d3b4bd8,"[12, 21]",22,NEWMA_m,[22]
+351259,icd3_local_cov_twoevent,3e2cd069c93a3820f05b0479e508426d3a4b4651f8b83318a47d003b5d3b4bd8,"[12, 21]",22,NEWMA_4m,[22]
+351259,synth_highdim_sparse_twoevent,64f7c760b15a12523692a9c199184b4bf9496064a4bb2420870990c3c1c6e687,"[14, 24]",24,MMD,"[19, 25, 29]"
+351259,synth_highdim_sparse_twoevent,64f7c760b15a12523692a9c199184b4bf9496064a4bb2420870990c3c1c6e687,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351259,synth_highdim_sparse_twoevent,64f7c760b15a12523692a9c199184b4bf9496064a4bb2420870990c3c1c6e687,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351259,synth_dependency_only_twoevent,ca135b31f7d4a7d1be86bcb91441fbc59b8c7aef54a6eb08beea22f351fba6c6,"[12, 20]",20,MMD,[]
+351259,synth_dependency_only_twoevent,ca135b31f7d4a7d1be86bcb91441fbc59b8c7aef54a6eb08beea22f351fba6c6,"[12, 20]",20,NEWMA_m,[]
+351259,synth_dependency_only_twoevent,ca135b31f7d4a7d1be86bcb91441fbc59b8c7aef54a6eb08beea22f351fba6c6,"[12, 20]",20,NEWMA_4m,[]
+351259,synth_cluster_local_corr_twoevent,adbfc7f038bb9421fad19e5d1a0832c5ec656a4ec3cb3573f48ffcfb285012d0,"[12, 22]",24,MMD,[]
+351259,synth_cluster_local_corr_twoevent,adbfc7f038bb9421fad19e5d1a0832c5ec656a4ec3cb3573f48ffcfb285012d0,"[12, 22]",24,NEWMA_m,[]
+351259,synth_cluster_local_corr_twoevent,adbfc7f038bb9421fad19e5d1a0832c5ec656a4ec3cb3573f48ffcfb285012d0,"[12, 22]",24,NEWMA_4m,[]
+351259,synth_small_cluster_imbalance_twoevent,f9313a8bfdf491dea0bb95bdb9620c42d9b6c29d07d733548b1dfc418392bd02,"[13, 22]",22,MMD,[]
+351259,synth_small_cluster_imbalance_twoevent,f9313a8bfdf491dea0bb95bdb9620c42d9b6c29d07d733548b1dfc418392bd02,"[13, 22]",22,NEWMA_m,[]
+351259,synth_small_cluster_imbalance_twoevent,f9313a8bfdf491dea0bb95bdb9620c42d9b6c29d07d733548b1dfc418392bd02,"[13, 22]",22,NEWMA_4m,[]
+351259,synth_recurrent_local_twoevent,c5edeab77a044c2d8cde9121fc27b7b283c1fe3db4cb4e8d8fa44b19560f06da,"[12, 20]",22,MMD,"[15, 21]"
+351259,synth_recurrent_local_twoevent,c5edeab77a044c2d8cde9121fc27b7b283c1fe3db4cb4e8d8fa44b19560f06da,"[12, 20]",22,NEWMA_m,"[13, 22, 27]"
+351259,synth_recurrent_local_twoevent,c5edeab77a044c2d8cde9121fc27b7b283c1fe3db4cb4e8d8fa44b19560f06da,"[12, 20]",22,NEWMA_4m,"[13, 22, 27]"
+351259,synth_mixed_local_global_twoevent,7832d1d69559ab0d76564580b87f86d543cd47c77b30e0006cef058e2a5f16fc,"[12, 21]",22,MMD,"[13, 22]"
+351259,synth_mixed_local_global_twoevent,7832d1d69559ab0d76564580b87f86d543cd47c77b30e0006cef058e2a5f16fc,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351259,synth_mixed_local_global_twoevent,7832d1d69559ab0d76564580b87f86d543cd47c77b30e0006cef058e2a5f16fc,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351259,synth_heavytail_local_twoevent,6231f803eb0e1afe359400639c1f093b5759049bf267a23916f913cacd518977,"[12, 20]",20,MMD,[]
+351259,synth_heavytail_local_twoevent,6231f803eb0e1afe359400639c1f093b5759049bf267a23916f913cacd518977,"[12, 20]",20,NEWMA_m,[13]
+351259,synth_heavytail_local_twoevent,6231f803eb0e1afe359400639c1f093b5759049bf267a23916f913cacd518977,"[12, 20]",20,NEWMA_4m,[13]
+351259,gradual_clustered_gaussian_twoevent,bc78eed8890a02e8923dee0971e9ad5c01f5e967bf2f32248eea9e44a82bbe9c,"[12, 24]",26,MMD,"[20, 25]"
+351259,gradual_clustered_gaussian_twoevent,bc78eed8890a02e8923dee0971e9ad5c01f5e967bf2f32248eea9e44a82bbe9c,"[12, 24]",26,NEWMA_m,"[15, 23]"
+351259,gradual_clustered_gaussian_twoevent,bc78eed8890a02e8923dee0971e9ad5c01f5e967bf2f32248eea9e44a82bbe9c,"[12, 24]",26,NEWMA_4m,"[15, 23]"
+351259,gas_sensor16_balanced_twoevent,9e5e42287f91b9952d605a50081f15e68ca15a9745d25565f9902cffe643274c,"[18, 29]",30,MMD,[]
+351259,gas_sensor16_balanced_twoevent,9e5e42287f91b9952d605a50081f15e68ca15a9745d25565f9902cffe643274c,"[18, 29]",30,NEWMA_m,[]
+351259,gas_sensor16_balanced_twoevent,9e5e42287f91b9952d605a50081f15e68ca15a9745d25565f9902cffe643274c,"[18, 29]",30,NEWMA_4m,[]
+351259,airquality_sensor_localized_twoevent,8eb014249d27c9332fb41474ff124787c2b32152db412acf38c827f7940b2939,"[15, 24]",21,MMD,"[12, 16, 25]"
+351259,airquality_sensor_localized_twoevent,8eb014249d27c9332fb41474ff124787c2b32152db412acf38c827f7940b2939,"[15, 24]",21,NEWMA_m,"[16, 26]"
+351259,airquality_sensor_localized_twoevent,8eb014249d27c9332fb41474ff124787c2b32152db412acf38c827f7940b2939,"[15, 24]",21,NEWMA_4m,"[16, 26]"
+351296,icd3_local_mean_twoevent,4cb80ce5fce311fed43cb053468a150fb1292e54669d6894dd9ba6e935960041,"[12, 20]",20,MMD,[13]
+351296,icd3_local_mean_twoevent,4cb80ce5fce311fed43cb053468a150fb1292e54669d6894dd9ba6e935960041,"[12, 20]",20,NEWMA_m,[13]
+351296,icd3_local_mean_twoevent,4cb80ce5fce311fed43cb053468a150fb1292e54669d6894dd9ba6e935960041,"[12, 20]",20,NEWMA_4m,[13]
+351296,icd3_local_cov_twoevent,a57b61f1c2f1d6ccbb86fbcb382aaab9beea3fd7fc5b98951d24a57054ca2a94,"[12, 21]",22,MMD,"[16, 25]"
+351296,icd3_local_cov_twoevent,a57b61f1c2f1d6ccbb86fbcb382aaab9beea3fd7fc5b98951d24a57054ca2a94,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351296,icd3_local_cov_twoevent,a57b61f1c2f1d6ccbb86fbcb382aaab9beea3fd7fc5b98951d24a57054ca2a94,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351296,synth_highdim_sparse_twoevent,bcfc5152bc3eebe83a7e981e5d01ad3082772038b7077035c8e392ed1b57c2c9,"[14, 24]",24,MMD,"[15, 19, 25]"
+351296,synth_highdim_sparse_twoevent,bcfc5152bc3eebe83a7e981e5d01ad3082772038b7077035c8e392ed1b57c2c9,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351296,synth_highdim_sparse_twoevent,bcfc5152bc3eebe83a7e981e5d01ad3082772038b7077035c8e392ed1b57c2c9,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351296,synth_dependency_only_twoevent,f1747446e1f8ee2c5be32af0e72c2142c2fcd72b5af0279572ca28a2fc539615,"[12, 20]",20,MMD,[]
+351296,synth_dependency_only_twoevent,f1747446e1f8ee2c5be32af0e72c2142c2fcd72b5af0279572ca28a2fc539615,"[12, 20]",20,NEWMA_m,[]
+351296,synth_dependency_only_twoevent,f1747446e1f8ee2c5be32af0e72c2142c2fcd72b5af0279572ca28a2fc539615,"[12, 20]",20,NEWMA_4m,[]
+351296,synth_cluster_local_corr_twoevent,0edc36649a1ec022bcb09ff78506247d2a33b04fb12b8110135b2621b5d150ce,"[12, 22]",24,MMD,[]
+351296,synth_cluster_local_corr_twoevent,0edc36649a1ec022bcb09ff78506247d2a33b04fb12b8110135b2621b5d150ce,"[12, 22]",24,NEWMA_m,[]
+351296,synth_cluster_local_corr_twoevent,0edc36649a1ec022bcb09ff78506247d2a33b04fb12b8110135b2621b5d150ce,"[12, 22]",24,NEWMA_4m,[]
+351296,synth_small_cluster_imbalance_twoevent,456e14966bfbe0e58960567c8055c825ac6e3216a1ca930b6dbb816fcacfb940,"[13, 22]",22,MMD,[]
+351296,synth_small_cluster_imbalance_twoevent,456e14966bfbe0e58960567c8055c825ac6e3216a1ca930b6dbb816fcacfb940,"[13, 22]",22,NEWMA_m,[23]
+351296,synth_small_cluster_imbalance_twoevent,456e14966bfbe0e58960567c8055c825ac6e3216a1ca930b6dbb816fcacfb940,"[13, 22]",22,NEWMA_4m,[23]
+351296,synth_recurrent_local_twoevent,6f02432d9952eda05c686c19c2d1336983adc89633fbb9567b25a2ad6fd5cebe,"[12, 20]",22,MMD,"[13, 24]"
+351296,synth_recurrent_local_twoevent,6f02432d9952eda05c686c19c2d1336983adc89633fbb9567b25a2ad6fd5cebe,"[12, 20]",22,NEWMA_m,"[13, 21]"
+351296,synth_recurrent_local_twoevent,6f02432d9952eda05c686c19c2d1336983adc89633fbb9567b25a2ad6fd5cebe,"[12, 20]",22,NEWMA_4m,"[13, 21]"
+351296,synth_mixed_local_global_twoevent,b82f2f4234df114cfd3a0b13cbe81b6e30e230d0a7602dbfef29be3d28ba4df4,"[12, 21]",22,MMD,"[13, 22]"
+351296,synth_mixed_local_global_twoevent,b82f2f4234df114cfd3a0b13cbe81b6e30e230d0a7602dbfef29be3d28ba4df4,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351296,synth_mixed_local_global_twoevent,b82f2f4234df114cfd3a0b13cbe81b6e30e230d0a7602dbfef29be3d28ba4df4,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351296,synth_heavytail_local_twoevent,93882d6a46a32ac2ec31864414be0b9f4fcac12dab809bd7e3ad4ee784088eae,"[12, 20]",20,MMD,[]
+351296,synth_heavytail_local_twoevent,93882d6a46a32ac2ec31864414be0b9f4fcac12dab809bd7e3ad4ee784088eae,"[12, 20]",20,NEWMA_m,[13]
+351296,synth_heavytail_local_twoevent,93882d6a46a32ac2ec31864414be0b9f4fcac12dab809bd7e3ad4ee784088eae,"[12, 20]",20,NEWMA_4m,[13]
+351296,gradual_clustered_gaussian_twoevent,d462ab6ebde12312cee6be03a8f2f6a47e5a117e7022a572c3c65e0720c749ca,"[12, 24]",26,MMD,"[13, 20, 25]"
+351296,gradual_clustered_gaussian_twoevent,d462ab6ebde12312cee6be03a8f2f6a47e5a117e7022a572c3c65e0720c749ca,"[12, 24]",26,NEWMA_m,"[13, 17]"
+351296,gradual_clustered_gaussian_twoevent,d462ab6ebde12312cee6be03a8f2f6a47e5a117e7022a572c3c65e0720c749ca,"[12, 24]",26,NEWMA_4m,[13]
+351296,gas_sensor16_balanced_twoevent,190a401048c203eb96af3b05161042e66f97b7ae0f31e4880d4c95be4a524528,"[18, 29]",30,MMD,[]
+351296,gas_sensor16_balanced_twoevent,190a401048c203eb96af3b05161042e66f97b7ae0f31e4880d4c95be4a524528,"[18, 29]",30,NEWMA_m,[]
+351296,gas_sensor16_balanced_twoevent,190a401048c203eb96af3b05161042e66f97b7ae0f31e4880d4c95be4a524528,"[18, 29]",30,NEWMA_4m,[]
+351296,airquality_sensor_localized_twoevent,3bdc119d914ec9c10c31d3ea66872a4b33f3fd2c0c4139f5061e3a988be76c90,"[15, 24]",21,MMD,"[16, 25]"
+351296,airquality_sensor_localized_twoevent,3bdc119d914ec9c10c31d3ea66872a4b33f3fd2c0c4139f5061e3a988be76c90,"[15, 24]",21,NEWMA_m,[16]
+351296,airquality_sensor_localized_twoevent,3bdc119d914ec9c10c31d3ea66872a4b33f3fd2c0c4139f5061e3a988be76c90,"[15, 24]",21,NEWMA_4m,[16]
+351333,icd3_local_mean_twoevent,b4c30c0831058230cb57ba714f77ea0b7d953500c60e61f1b16d7dfabc94c2a2,"[12, 20]",20,MMD,[13]
+351333,icd3_local_mean_twoevent,b4c30c0831058230cb57ba714f77ea0b7d953500c60e61f1b16d7dfabc94c2a2,"[12, 20]",20,NEWMA_m,"[12, 21]"
+351333,icd3_local_mean_twoevent,b4c30c0831058230cb57ba714f77ea0b7d953500c60e61f1b16d7dfabc94c2a2,"[12, 20]",20,NEWMA_4m,"[12, 21]"
+351333,icd3_local_cov_twoevent,3d70ada37b06b7240040d31c594c17502aa222d01e3cc75eecb157d8f70f3544,"[12, 21]",22,MMD,[22]
+351333,icd3_local_cov_twoevent,3d70ada37b06b7240040d31c594c17502aa222d01e3cc75eecb157d8f70f3544,"[12, 21]",22,NEWMA_m,[22]
+351333,icd3_local_cov_twoevent,3d70ada37b06b7240040d31c594c17502aa222d01e3cc75eecb157d8f70f3544,"[12, 21]",22,NEWMA_4m,[22]
+351333,synth_highdim_sparse_twoevent,d2510e20cc83407117de86d493bf19e52e017f23a87602b727b22d8d761f6785,"[14, 24]",24,MMD,"[15, 19]"
+351333,synth_highdim_sparse_twoevent,d2510e20cc83407117de86d493bf19e52e017f23a87602b727b22d8d761f6785,"[14, 24]",24,NEWMA_m,[15]
+351333,synth_highdim_sparse_twoevent,d2510e20cc83407117de86d493bf19e52e017f23a87602b727b22d8d761f6785,"[14, 24]",24,NEWMA_4m,[15]
+351333,synth_dependency_only_twoevent,7de2715b962b0ab12530e7e185b21e922b661d7573cc57e0ac236a29ae8f5f3e,"[12, 20]",20,MMD,[18]
+351333,synth_dependency_only_twoevent,7de2715b962b0ab12530e7e185b21e922b661d7573cc57e0ac236a29ae8f5f3e,"[12, 20]",20,NEWMA_m,"[13, 21]"
+351333,synth_dependency_only_twoevent,7de2715b962b0ab12530e7e185b21e922b661d7573cc57e0ac236a29ae8f5f3e,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351333,synth_cluster_local_corr_twoevent,f0f7933bae82749fdc3af628183a1f9dc1a5cfad82051445351616bee7f2f269,"[12, 22]",24,MMD,[]
+351333,synth_cluster_local_corr_twoevent,f0f7933bae82749fdc3af628183a1f9dc1a5cfad82051445351616bee7f2f269,"[12, 22]",24,NEWMA_m,[]
+351333,synth_cluster_local_corr_twoevent,f0f7933bae82749fdc3af628183a1f9dc1a5cfad82051445351616bee7f2f269,"[12, 22]",24,NEWMA_4m,[]
+351333,synth_small_cluster_imbalance_twoevent,72e5eb1fc8c3a5cc08a5eb02ff91f078d42407625b5e3740b2c9ad2e720ce55c,"[13, 22]",22,MMD,[]
+351333,synth_small_cluster_imbalance_twoevent,72e5eb1fc8c3a5cc08a5eb02ff91f078d42407625b5e3740b2c9ad2e720ce55c,"[13, 22]",22,NEWMA_m,[]
+351333,synth_small_cluster_imbalance_twoevent,72e5eb1fc8c3a5cc08a5eb02ff91f078d42407625b5e3740b2c9ad2e720ce55c,"[13, 22]",22,NEWMA_4m,[]
+351333,synth_recurrent_local_twoevent,5906050e968e229b312de99b9f7492bfca9f4d67a95dd37d0f2b68d12ecdf956,"[12, 20]",22,MMD,[13]
+351333,synth_recurrent_local_twoevent,5906050e968e229b312de99b9f7492bfca9f4d67a95dd37d0f2b68d12ecdf956,"[12, 20]",22,NEWMA_m,"[13, 18]"
+351333,synth_recurrent_local_twoevent,5906050e968e229b312de99b9f7492bfca9f4d67a95dd37d0f2b68d12ecdf956,"[12, 20]",22,NEWMA_4m,"[13, 18]"
+351333,synth_mixed_local_global_twoevent,0fa576cffe7156764e883ce605a203218508fbf8ac81f69a6ce99b35dc8a1872,"[12, 21]",22,MMD,"[13, 22]"
+351333,synth_mixed_local_global_twoevent,0fa576cffe7156764e883ce605a203218508fbf8ac81f69a6ce99b35dc8a1872,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351333,synth_mixed_local_global_twoevent,0fa576cffe7156764e883ce605a203218508fbf8ac81f69a6ce99b35dc8a1872,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351333,synth_heavytail_local_twoevent,30ec049c2daedf7828bf949c32c9af6eeee8e342ec98b5b12f7c91ed132ded18,"[12, 20]",20,MMD,[]
+351333,synth_heavytail_local_twoevent,30ec049c2daedf7828bf949c32c9af6eeee8e342ec98b5b12f7c91ed132ded18,"[12, 20]",20,NEWMA_m,[13]
+351333,synth_heavytail_local_twoevent,30ec049c2daedf7828bf949c32c9af6eeee8e342ec98b5b12f7c91ed132ded18,"[12, 20]",20,NEWMA_4m,[13]
+351333,gradual_clustered_gaussian_twoevent,db7c0e77b7d1403d9d909db1f1f5f3c641ed9104685e246c96b2a4bd69388987,"[12, 24]",26,MMD,[25]
+351333,gradual_clustered_gaussian_twoevent,db7c0e77b7d1403d9d909db1f1f5f3c641ed9104685e246c96b2a4bd69388987,"[12, 24]",26,NEWMA_m,"[17, 25]"
+351333,gradual_clustered_gaussian_twoevent,db7c0e77b7d1403d9d909db1f1f5f3c641ed9104685e246c96b2a4bd69388987,"[12, 24]",26,NEWMA_4m,"[17, 25]"
+351333,gas_sensor16_balanced_twoevent,ea1e7cd31df0fdb51647d1ba6d18342a558a81b8ba08f52c4f64fc733156915c,"[18, 29]",30,MMD,[]
+351333,gas_sensor16_balanced_twoevent,ea1e7cd31df0fdb51647d1ba6d18342a558a81b8ba08f52c4f64fc733156915c,"[18, 29]",30,NEWMA_m,[]
+351333,gas_sensor16_balanced_twoevent,ea1e7cd31df0fdb51647d1ba6d18342a558a81b8ba08f52c4f64fc733156915c,"[18, 29]",30,NEWMA_4m,[]
+351333,airquality_sensor_localized_twoevent,cd155aa599c2ddc75ea72f31cb0bd98ab641ff83f3591161b33a1be2269b126b,"[15, 24]",21,MMD,"[16, 25]"
+351333,airquality_sensor_localized_twoevent,cd155aa599c2ddc75ea72f31cb0bd98ab641ff83f3591161b33a1be2269b126b,"[15, 24]",21,NEWMA_m,"[16, 25]"
+351333,airquality_sensor_localized_twoevent,cd155aa599c2ddc75ea72f31cb0bd98ab641ff83f3591161b33a1be2269b126b,"[15, 24]",21,NEWMA_4m,"[16, 25]"
+351370,icd3_local_mean_twoevent,4515d0f1ba6a13d20322efacf2135732edce6bc9f1ba641308b14b5d9969abdb,"[12, 20]",20,MMD,[16]
+351370,icd3_local_mean_twoevent,4515d0f1ba6a13d20322efacf2135732edce6bc9f1ba641308b14b5d9969abdb,"[12, 20]",20,NEWMA_m,"[13, 21]"
+351370,icd3_local_mean_twoevent,4515d0f1ba6a13d20322efacf2135732edce6bc9f1ba641308b14b5d9969abdb,"[12, 20]",20,NEWMA_4m,"[13, 21]"
+351370,icd3_local_cov_twoevent,7303167d5f31115978b77507c012f219e8ac2c0c6ad7113a5b4e045295e6978b,"[12, 21]",22,MMD,[22]
+351370,icd3_local_cov_twoevent,7303167d5f31115978b77507c012f219e8ac2c0c6ad7113a5b4e045295e6978b,"[12, 21]",22,NEWMA_m,[22]
+351370,icd3_local_cov_twoevent,7303167d5f31115978b77507c012f219e8ac2c0c6ad7113a5b4e045295e6978b,"[12, 21]",22,NEWMA_4m,[22]
+351370,synth_highdim_sparse_twoevent,08fe860c5ae171347c4932a410bf3e6f899ad2a5528ef09ea6ae42bbb8bd1569,"[14, 24]",24,MMD,"[15, 19]"
+351370,synth_highdim_sparse_twoevent,08fe860c5ae171347c4932a410bf3e6f899ad2a5528ef09ea6ae42bbb8bd1569,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351370,synth_highdim_sparse_twoevent,08fe860c5ae171347c4932a410bf3e6f899ad2a5528ef09ea6ae42bbb8bd1569,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351370,synth_dependency_only_twoevent,e001a038a9a0097e2c9ff6b2e8bc475c8d159f4d6ded427e629428921180bd8b,"[12, 20]",20,MMD,[]
+351370,synth_dependency_only_twoevent,e001a038a9a0097e2c9ff6b2e8bc475c8d159f4d6ded427e629428921180bd8b,"[12, 20]",20,NEWMA_m,[]
+351370,synth_dependency_only_twoevent,e001a038a9a0097e2c9ff6b2e8bc475c8d159f4d6ded427e629428921180bd8b,"[12, 20]",20,NEWMA_4m,[]
+351370,synth_cluster_local_corr_twoevent,fb3f10f00a2f1b9b0fefdbf2a9bc312674d14e4c68fb251d512c86c2a9d4e8cb,"[12, 22]",24,MMD,[]
+351370,synth_cluster_local_corr_twoevent,fb3f10f00a2f1b9b0fefdbf2a9bc312674d14e4c68fb251d512c86c2a9d4e8cb,"[12, 22]",24,NEWMA_m,[]
+351370,synth_cluster_local_corr_twoevent,fb3f10f00a2f1b9b0fefdbf2a9bc312674d14e4c68fb251d512c86c2a9d4e8cb,"[12, 22]",24,NEWMA_4m,[]
+351370,synth_small_cluster_imbalance_twoevent,646da11a9f38756061b23a6daf9787c2db8398ebbb48fd9f4b4f41e863a891fd,"[13, 22]",22,MMD,[]
+351370,synth_small_cluster_imbalance_twoevent,646da11a9f38756061b23a6daf9787c2db8398ebbb48fd9f4b4f41e863a891fd,"[13, 22]",22,NEWMA_m,[]
+351370,synth_small_cluster_imbalance_twoevent,646da11a9f38756061b23a6daf9787c2db8398ebbb48fd9f4b4f41e863a891fd,"[13, 22]",22,NEWMA_4m,[23]
+351370,synth_recurrent_local_twoevent,2a9bdf12a47fa5a418367e2580f2fb98069850f649582b0dbc95d6bb9f207bc9,"[12, 20]",22,MMD,[]
+351370,synth_recurrent_local_twoevent,2a9bdf12a47fa5a418367e2580f2fb98069850f649582b0dbc95d6bb9f207bc9,"[12, 20]",22,NEWMA_m,[13]
+351370,synth_recurrent_local_twoevent,2a9bdf12a47fa5a418367e2580f2fb98069850f649582b0dbc95d6bb9f207bc9,"[12, 20]",22,NEWMA_4m,[13]
+351370,synth_mixed_local_global_twoevent,9e555691fc4a6bd2e8071ae8cc22a5c8b6b9d77ab74f981527efd25aa1b4437c,"[12, 21]",22,MMD,"[13, 21]"
+351370,synth_mixed_local_global_twoevent,9e555691fc4a6bd2e8071ae8cc22a5c8b6b9d77ab74f981527efd25aa1b4437c,"[12, 21]",22,NEWMA_m,[13]
+351370,synth_mixed_local_global_twoevent,9e555691fc4a6bd2e8071ae8cc22a5c8b6b9d77ab74f981527efd25aa1b4437c,"[12, 21]",22,NEWMA_4m,[13]
+351370,synth_heavytail_local_twoevent,74ae516db33b56b24bbb4906a69328e6e3e36a367da599214e289284b7c393a1,"[12, 20]",20,MMD,[21]
+351370,synth_heavytail_local_twoevent,74ae516db33b56b24bbb4906a69328e6e3e36a367da599214e289284b7c393a1,"[12, 20]",20,NEWMA_m,[13]
+351370,synth_heavytail_local_twoevent,74ae516db33b56b24bbb4906a69328e6e3e36a367da599214e289284b7c393a1,"[12, 20]",20,NEWMA_4m,[13]
+351370,gradual_clustered_gaussian_twoevent,261258c8516bfe785b2c5bdcfd54da7aa9d9fae9d620575575b77be6939706cd,"[12, 24]",26,MMD,[18]
+351370,gradual_clustered_gaussian_twoevent,261258c8516bfe785b2c5bdcfd54da7aa9d9fae9d620575575b77be6939706cd,"[12, 24]",26,NEWMA_m,"[15, 22]"
+351370,gradual_clustered_gaussian_twoevent,261258c8516bfe785b2c5bdcfd54da7aa9d9fae9d620575575b77be6939706cd,"[12, 24]",26,NEWMA_4m,"[15, 22]"
+351370,gas_sensor16_balanced_twoevent,5656b71f213e0316ee5d48ae0226bfccd7d4ed54b83862933c37d3eb8a6b04e7,"[18, 29]",30,MMD,[]
+351370,gas_sensor16_balanced_twoevent,5656b71f213e0316ee5d48ae0226bfccd7d4ed54b83862933c37d3eb8a6b04e7,"[18, 29]",30,NEWMA_m,[]
+351370,gas_sensor16_balanced_twoevent,5656b71f213e0316ee5d48ae0226bfccd7d4ed54b83862933c37d3eb8a6b04e7,"[18, 29]",30,NEWMA_4m,[]
+351370,airquality_sensor_localized_twoevent,ede09b412e566789e07387798b2dd3c1b45e9a843e68bdb988a350f00efff054,"[15, 24]",21,MMD,[16]
+351370,airquality_sensor_localized_twoevent,ede09b412e566789e07387798b2dd3c1b45e9a843e68bdb988a350f00efff054,"[15, 24]",21,NEWMA_m,[16]
+351370,airquality_sensor_localized_twoevent,ede09b412e566789e07387798b2dd3c1b45e9a843e68bdb988a350f00efff054,"[15, 24]",21,NEWMA_4m,[16]
+351407,icd3_local_mean_twoevent,e8e7ec9de4d221691db0bbcf2e9004a980570b84a5bc98200fd789426de62fcc,"[12, 20]",20,MMD,[]
+351407,icd3_local_mean_twoevent,e8e7ec9de4d221691db0bbcf2e9004a980570b84a5bc98200fd789426de62fcc,"[12, 20]",20,NEWMA_m,[21]
+351407,icd3_local_mean_twoevent,e8e7ec9de4d221691db0bbcf2e9004a980570b84a5bc98200fd789426de62fcc,"[12, 20]",20,NEWMA_4m,[]
+351407,icd3_local_cov_twoevent,42e1908f8b6fa2241564832d79cf5816a9ef6824ed1980e5af7d57a692c1447c,"[12, 21]",22,MMD,"[22, 26]"
+351407,icd3_local_cov_twoevent,42e1908f8b6fa2241564832d79cf5816a9ef6824ed1980e5af7d57a692c1447c,"[12, 21]",22,NEWMA_m,[22]
+351407,icd3_local_cov_twoevent,42e1908f8b6fa2241564832d79cf5816a9ef6824ed1980e5af7d57a692c1447c,"[12, 21]",22,NEWMA_4m,[22]
+351407,synth_highdim_sparse_twoevent,88312e6fecf9239bc65b0e7bcc1481a33d5b6268c81d18c909ecbbbc7f565fb3,"[14, 24]",24,MMD,"[19, 25]"
+351407,synth_highdim_sparse_twoevent,88312e6fecf9239bc65b0e7bcc1481a33d5b6268c81d18c909ecbbbc7f565fb3,"[14, 24]",24,NEWMA_m,[15]
+351407,synth_highdim_sparse_twoevent,88312e6fecf9239bc65b0e7bcc1481a33d5b6268c81d18c909ecbbbc7f565fb3,"[14, 24]",24,NEWMA_4m,[15]
+351407,synth_dependency_only_twoevent,a8b806e01c159c4a49dd3da95bfef3698b2cb23069d634f69ef0a60847f07629,"[12, 20]",20,MMD,[13]
+351407,synth_dependency_only_twoevent,a8b806e01c159c4a49dd3da95bfef3698b2cb23069d634f69ef0a60847f07629,"[12, 20]",20,NEWMA_m,"[13, 21]"
+351407,synth_dependency_only_twoevent,a8b806e01c159c4a49dd3da95bfef3698b2cb23069d634f69ef0a60847f07629,"[12, 20]",20,NEWMA_4m,[]
+351407,synth_cluster_local_corr_twoevent,09df879ab74ac14214df262e7e8c64fe24827c71712d7d722be0fa4d2039c1d9,"[12, 22]",24,MMD,[]
+351407,synth_cluster_local_corr_twoevent,09df879ab74ac14214df262e7e8c64fe24827c71712d7d722be0fa4d2039c1d9,"[12, 22]",24,NEWMA_m,[]
+351407,synth_cluster_local_corr_twoevent,09df879ab74ac14214df262e7e8c64fe24827c71712d7d722be0fa4d2039c1d9,"[12, 22]",24,NEWMA_4m,[]
+351407,synth_small_cluster_imbalance_twoevent,351df4b06b07dba96d5ff51d6d03f76a443865c448b2dc9e654aaa073562419e,"[13, 22]",22,MMD,[]
+351407,synth_small_cluster_imbalance_twoevent,351df4b06b07dba96d5ff51d6d03f76a443865c448b2dc9e654aaa073562419e,"[13, 22]",22,NEWMA_m,[]
+351407,synth_small_cluster_imbalance_twoevent,351df4b06b07dba96d5ff51d6d03f76a443865c448b2dc9e654aaa073562419e,"[13, 22]",22,NEWMA_4m,[]
+351407,synth_recurrent_local_twoevent,00bd1c2b3a5b0a9840da16e9bd749c4c435a8bbdc73d7854619a49a24ca34a5e,"[12, 20]",22,MMD,[]
+351407,synth_recurrent_local_twoevent,00bd1c2b3a5b0a9840da16e9bd749c4c435a8bbdc73d7854619a49a24ca34a5e,"[12, 20]",22,NEWMA_m,"[13, 22]"
+351407,synth_recurrent_local_twoevent,00bd1c2b3a5b0a9840da16e9bd749c4c435a8bbdc73d7854619a49a24ca34a5e,"[12, 20]",22,NEWMA_4m,"[13, 22]"
+351407,synth_mixed_local_global_twoevent,97406ab83dbd837f453f060ac18171af7ac6fd8388eca08d33c0f10b6628d062,"[12, 21]",22,MMD,"[13, 22]"
+351407,synth_mixed_local_global_twoevent,97406ab83dbd837f453f060ac18171af7ac6fd8388eca08d33c0f10b6628d062,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351407,synth_mixed_local_global_twoevent,97406ab83dbd837f453f060ac18171af7ac6fd8388eca08d33c0f10b6628d062,"[12, 21]",22,NEWMA_4m,"[13, 22]"
+351407,synth_heavytail_local_twoevent,cdec5f500fc294961e717b5fcbab67b09873ecde1f67fab344cade43fb0ff391,"[12, 20]",20,MMD,[]
+351407,synth_heavytail_local_twoevent,cdec5f500fc294961e717b5fcbab67b09873ecde1f67fab344cade43fb0ff391,"[12, 20]",20,NEWMA_m,[13]
+351407,synth_heavytail_local_twoevent,cdec5f500fc294961e717b5fcbab67b09873ecde1f67fab344cade43fb0ff391,"[12, 20]",20,NEWMA_4m,[13]
+351407,gradual_clustered_gaussian_twoevent,1f8c2e13d2300834e2bc9e271e2f36f8a57d74debea6e803650d6eb1d693618a,"[12, 24]",26,MMD,"[20, 25]"
+351407,gradual_clustered_gaussian_twoevent,1f8c2e13d2300834e2bc9e271e2f36f8a57d74debea6e803650d6eb1d693618a,"[12, 24]",26,NEWMA_m,"[17, 25]"
+351407,gradual_clustered_gaussian_twoevent,1f8c2e13d2300834e2bc9e271e2f36f8a57d74debea6e803650d6eb1d693618a,"[12, 24]",26,NEWMA_4m,"[18, 25]"
+351407,gas_sensor16_balanced_twoevent,cc33198fc47eb5b7d532a22d7acaa58bdc028653fab17906595a3f94ab20dc4a,"[18, 29]",30,MMD,[]
+351407,gas_sensor16_balanced_twoevent,cc33198fc47eb5b7d532a22d7acaa58bdc028653fab17906595a3f94ab20dc4a,"[18, 29]",30,NEWMA_m,[]
+351407,gas_sensor16_balanced_twoevent,cc33198fc47eb5b7d532a22d7acaa58bdc028653fab17906595a3f94ab20dc4a,"[18, 29]",30,NEWMA_4m,[]
+351407,airquality_sensor_localized_twoevent,4680ae2e3a63718a0d7d65c5d663cebfe28ae8752699ecc39d5d849a9d09430f,"[15, 24]",21,MMD,[]
+351407,airquality_sensor_localized_twoevent,4680ae2e3a63718a0d7d65c5d663cebfe28ae8752699ecc39d5d849a9d09430f,"[15, 24]",21,NEWMA_m,"[16, 26]"
+351407,airquality_sensor_localized_twoevent,4680ae2e3a63718a0d7d65c5d663cebfe28ae8752699ecc39d5d849a9d09430f,"[15, 24]",21,NEWMA_4m,"[16, 26]"
+351444,icd3_local_mean_twoevent,02f8c5e8fe72a97a317b098c74511d632dde510ceb3175d78310e66f1c3e3235,"[12, 20]",20,MMD,[16]
+351444,icd3_local_mean_twoevent,02f8c5e8fe72a97a317b098c74511d632dde510ceb3175d78310e66f1c3e3235,"[12, 20]",20,NEWMA_m,[21]
+351444,icd3_local_mean_twoevent,02f8c5e8fe72a97a317b098c74511d632dde510ceb3175d78310e66f1c3e3235,"[12, 20]",20,NEWMA_4m,[21]
+351444,icd3_local_cov_twoevent,84c7a7359377790318ee74bf53cd5b0b0d17b551c378946ee65ac6ad73a5b1a5,"[12, 21]",22,MMD,[22]
+351444,icd3_local_cov_twoevent,84c7a7359377790318ee74bf53cd5b0b0d17b551c378946ee65ac6ad73a5b1a5,"[12, 21]",22,NEWMA_m,[22]
+351444,icd3_local_cov_twoevent,84c7a7359377790318ee74bf53cd5b0b0d17b551c378946ee65ac6ad73a5b1a5,"[12, 21]",22,NEWMA_4m,[22]
+351444,synth_highdim_sparse_twoevent,6bb082ed176cb7266d4971fdbeee2bc7d7a2e80bcebc24fec87c7a644d3190c7,"[14, 24]",24,MMD,"[15, 19, 25]"
+351444,synth_highdim_sparse_twoevent,6bb082ed176cb7266d4971fdbeee2bc7d7a2e80bcebc24fec87c7a644d3190c7,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351444,synth_highdim_sparse_twoevent,6bb082ed176cb7266d4971fdbeee2bc7d7a2e80bcebc24fec87c7a644d3190c7,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351444,synth_dependency_only_twoevent,3d2ed4a2f7e6e76ce602c42d695027f281200d57a2f6ef811dd43329b75fbba4,"[12, 20]",20,MMD,[]
+351444,synth_dependency_only_twoevent,3d2ed4a2f7e6e76ce602c42d695027f281200d57a2f6ef811dd43329b75fbba4,"[12, 20]",20,NEWMA_m,[]
+351444,synth_dependency_only_twoevent,3d2ed4a2f7e6e76ce602c42d695027f281200d57a2f6ef811dd43329b75fbba4,"[12, 20]",20,NEWMA_4m,[]
+351444,synth_cluster_local_corr_twoevent,7b328ba772baefb465bc04a891281b05e14096195a62de013f285234d7b5f0a7,"[12, 22]",24,MMD,[]
+351444,synth_cluster_local_corr_twoevent,7b328ba772baefb465bc04a891281b05e14096195a62de013f285234d7b5f0a7,"[12, 22]",24,NEWMA_m,[]
+351444,synth_cluster_local_corr_twoevent,7b328ba772baefb465bc04a891281b05e14096195a62de013f285234d7b5f0a7,"[12, 22]",24,NEWMA_4m,[]
+351444,synth_small_cluster_imbalance_twoevent,258f8acb30a6dd92d9f605cb43604af1866d55032a776ecc6d45185658147df7,"[13, 22]",22,MMD,[]
+351444,synth_small_cluster_imbalance_twoevent,258f8acb30a6dd92d9f605cb43604af1866d55032a776ecc6d45185658147df7,"[13, 22]",22,NEWMA_m,[]
+351444,synth_small_cluster_imbalance_twoevent,258f8acb30a6dd92d9f605cb43604af1866d55032a776ecc6d45185658147df7,"[13, 22]",22,NEWMA_4m,[]
+351444,synth_recurrent_local_twoevent,3e0582e7b8f8dd98485612d1216c9378d039a805ad76a939986dfd125b4f77d0,"[12, 20]",22,MMD,"[13, 21]"
+351444,synth_recurrent_local_twoevent,3e0582e7b8f8dd98485612d1216c9378d039a805ad76a939986dfd125b4f77d0,"[12, 20]",22,NEWMA_m,[14]
+351444,synth_recurrent_local_twoevent,3e0582e7b8f8dd98485612d1216c9378d039a805ad76a939986dfd125b4f77d0,"[12, 20]",22,NEWMA_4m,[14]
+351444,synth_mixed_local_global_twoevent,af37fb6735faf2b085fd929589087052fdb05f82b8eef2c3e21a47dd44f73262,"[12, 21]",22,MMD,"[13, 22]"
+351444,synth_mixed_local_global_twoevent,af37fb6735faf2b085fd929589087052fdb05f82b8eef2c3e21a47dd44f73262,"[12, 21]",22,NEWMA_m,"[13, 22]"
+351444,synth_mixed_local_global_twoevent,af37fb6735faf2b085fd929589087052fdb05f82b8eef2c3e21a47dd44f73262,"[12, 21]",22,NEWMA_4m,[13]
+351444,synth_heavytail_local_twoevent,66dc28742daf6ae3abe91bb9db64ae277d8d669f7d2cad4bfa9eb272f8f8a616,"[12, 20]",20,MMD,[]
+351444,synth_heavytail_local_twoevent,66dc28742daf6ae3abe91bb9db64ae277d8d669f7d2cad4bfa9eb272f8f8a616,"[12, 20]",20,NEWMA_m,[13]
+351444,synth_heavytail_local_twoevent,66dc28742daf6ae3abe91bb9db64ae277d8d669f7d2cad4bfa9eb272f8f8a616,"[12, 20]",20,NEWMA_4m,[13]
+351444,gradual_clustered_gaussian_twoevent,ef64748755720adbe5619f9e80e600d4e0e765e1b7859aab2b9d815711c3261d,"[12, 24]",26,MMD,[19]
+351444,gradual_clustered_gaussian_twoevent,ef64748755720adbe5619f9e80e600d4e0e765e1b7859aab2b9d815711c3261d,"[12, 24]",26,NEWMA_m,"[16, 25]"
+351444,gradual_clustered_gaussian_twoevent,ef64748755720adbe5619f9e80e600d4e0e765e1b7859aab2b9d815711c3261d,"[12, 24]",26,NEWMA_4m,[16]
+351444,gas_sensor16_balanced_twoevent,1c52e114a0736e8ce83f54e2133c9b2f2982ddf0a7db6d24ebe442a19908711d,"[18, 29]",30,MMD,[]
+351444,gas_sensor16_balanced_twoevent,1c52e114a0736e8ce83f54e2133c9b2f2982ddf0a7db6d24ebe442a19908711d,"[18, 29]",30,NEWMA_m,[]
+351444,gas_sensor16_balanced_twoevent,1c52e114a0736e8ce83f54e2133c9b2f2982ddf0a7db6d24ebe442a19908711d,"[18, 29]",30,NEWMA_4m,[]
+351444,airquality_sensor_localized_twoevent,71d371b38cf9ea4557a9ba06d8f3603abd2961aa4a1044ea00863e236e240456,"[15, 24]",21,MMD,[16]
+351444,airquality_sensor_localized_twoevent,71d371b38cf9ea4557a9ba06d8f3603abd2961aa4a1044ea00863e236e240456,"[15, 24]",21,NEWMA_m,[16]
+351444,airquality_sensor_localized_twoevent,71d371b38cf9ea4557a9ba06d8f3603abd2961aa4a1044ea00863e236e240456,"[15, 24]",21,NEWMA_4m,[16]
+351481,icd3_local_mean_twoevent,5519117131e8915c2ea1824478bfca04ad492f623519dc0fec95eb7de6228a5e,"[12, 20]",20,MMD,[23]
+351481,icd3_local_mean_twoevent,5519117131e8915c2ea1824478bfca04ad492f623519dc0fec95eb7de6228a5e,"[12, 20]",20,NEWMA_m,"[14, 25]"
+351481,icd3_local_mean_twoevent,5519117131e8915c2ea1824478bfca04ad492f623519dc0fec95eb7de6228a5e,"[12, 20]",20,NEWMA_4m,"[14, 25]"
+351481,icd3_local_cov_twoevent,9412bf842645f5fbd2d0e380d415ddf3792651c715c982ac2cabe6c07e8f8a3a,"[12, 21]",22,MMD,[22]
+351481,icd3_local_cov_twoevent,9412bf842645f5fbd2d0e380d415ddf3792651c715c982ac2cabe6c07e8f8a3a,"[12, 21]",22,NEWMA_m,[22]
+351481,icd3_local_cov_twoevent,9412bf842645f5fbd2d0e380d415ddf3792651c715c982ac2cabe6c07e8f8a3a,"[12, 21]",22,NEWMA_4m,[22]
+351481,synth_highdim_sparse_twoevent,a7f5e590cb0e6aa21d6805a78adbbb98f97a9fb18ca36c741964a15d29b536f9,"[14, 24]",24,MMD,"[19, 25, 29]"
+351481,synth_highdim_sparse_twoevent,a7f5e590cb0e6aa21d6805a78adbbb98f97a9fb18ca36c741964a15d29b536f9,"[14, 24]",24,NEWMA_m,"[15, 25]"
+351481,synth_highdim_sparse_twoevent,a7f5e590cb0e6aa21d6805a78adbbb98f97a9fb18ca36c741964a15d29b536f9,"[14, 24]",24,NEWMA_4m,"[15, 25]"
+351481,synth_dependency_only_twoevent,af720c0521ac3aab21de5ac51c01c01b00d3c03e67c246a6c73402627c7d5522,"[12, 20]",20,MMD,[]
+351481,synth_dependency_only_twoevent,af720c0521ac3aab21de5ac51c01c01b00d3c03e67c246a6c73402627c7d5522,"[12, 20]",20,NEWMA_m,[]
+351481,synth_dependency_only_twoevent,af720c0521ac3aab21de5ac51c01c01b00d3c03e67c246a6c73402627c7d5522,"[12, 20]",20,NEWMA_4m,[]
+351481,synth_cluster_local_corr_twoevent,fbfe9af02ee508d8b45d3adfdf83aa28cf71a0a2fb764e8f5bcb9485542e6e57,"[12, 22]",24,MMD,[]
+351481,synth_cluster_local_corr_twoevent,fbfe9af02ee508d8b45d3adfdf83aa28cf71a0a2fb764e8f5bcb9485542e6e57,"[12, 22]",24,NEWMA_m,[]
+351481,synth_cluster_local_corr_twoevent,fbfe9af02ee508d8b45d3adfdf83aa28cf71a0a2fb764e8f5bcb9485542e6e57,"[12, 22]",24,NEWMA_4m,[]
+351481,synth_small_cluster_imbalance_twoevent,d53b1f251614b4a80a1a11bfa7ddce0b5142bd4eb259685dc68b78b4919b4cb8,"[13, 22]",22,MMD,[]
+351481,synth_small_cluster_imbalance_twoevent,d53b1f251614b4a80a1a11bfa7ddce0b5142bd4eb259685dc68b78b4919b4cb8,"[13, 22]",22,NEWMA_m,[]
+351481,synth_small_cluster_imbalance_twoevent,d53b1f251614b4a80a1a11bfa7ddce0b5142bd4eb259685dc68b78b4919b4cb8,"[13, 22]",22,NEWMA_4m,[]
+351481,synth_recurrent_local_twoevent,97b314e9d4a465d9847d600aa93eaab45bd64b8560c33d8dc3ca3ae9e61641b1,"[12, 20]",22,MMD,[24]
+351481,synth_recurrent_local_twoevent,97b314e9d4a465d9847d600aa93eaab45bd64b8560c33d8dc3ca3ae9e61641b1,"[12, 20]",22,NEWMA_m,[]
+351481,synth_recurrent_local_twoevent,97b314e9d4a465d9847d600aa93eaab45bd64b8560c33d8dc3ca3ae9e61641b1,"[12, 20]",22,NEWMA_4m,[]
+351481,synth_mixed_local_global_twoevent,efc1487506caffdf4a576de2ce7b5462213b07ca585048f3d0e74d14129c218f,"[12, 21]",22,MMD,"[13, 22]"
+351481,synth_mixed_local_global_twoevent,efc1487506caffdf4a576de2ce7b5462213b07ca585048f3d0e74d14129c218f,"[12, 21]",22,NEWMA_m,[13]
+351481,synth_mixed_local_global_twoevent,efc1487506caffdf4a576de2ce7b5462213b07ca585048f3d0e74d14129c218f,"[12, 21]",22,NEWMA_4m,[13]
+351481,synth_heavytail_local_twoevent,2c69067b90931fffbf45cfd6d04008befc01f1ac846776053f5962d594309d22,"[12, 20]",20,MMD,[21]
+351481,synth_heavytail_local_twoevent,2c69067b90931fffbf45cfd6d04008befc01f1ac846776053f5962d594309d22,"[12, 20]",20,NEWMA_m,[13]
+351481,synth_heavytail_local_twoevent,2c69067b90931fffbf45cfd6d04008befc01f1ac846776053f5962d594309d22,"[12, 20]",20,NEWMA_4m,[13]
+351481,gradual_clustered_gaussian_twoevent,7577ff34e79bcc718775e6c2f538ad98aac2182dfd510a4b6359791450e175a7,"[12, 24]",26,MMD,"[20, 25]"
+351481,gradual_clustered_gaussian_twoevent,7577ff34e79bcc718775e6c2f538ad98aac2182dfd510a4b6359791450e175a7,"[12, 24]",26,NEWMA_m,"[14, 25]"
+351481,gradual_clustered_gaussian_twoevent,7577ff34e79bcc718775e6c2f538ad98aac2182dfd510a4b6359791450e175a7,"[12, 24]",26,NEWMA_4m,[14]
+351481,gas_sensor16_balanced_twoevent,d13697a1400c2770ae2f5dcf42d30c710da9212bed86c62d2a408d06d13abf6b,"[18, 29]",30,MMD,[]
+351481,gas_sensor16_balanced_twoevent,d13697a1400c2770ae2f5dcf42d30c710da9212bed86c62d2a408d06d13abf6b,"[18, 29]",30,NEWMA_m,[]
+351481,gas_sensor16_balanced_twoevent,d13697a1400c2770ae2f5dcf42d30c710da9212bed86c62d2a408d06d13abf6b,"[18, 29]",30,NEWMA_4m,[]
+351481,airquality_sensor_localized_twoevent,403b5732d65cf90f58f688df37e134b1ec2a11c97bed8ddc65007fd14d544a3a,"[15, 24]",21,MMD,"[16, 20]"
+351481,airquality_sensor_localized_twoevent,403b5732d65cf90f58f688df37e134b1ec2a11c97bed8ddc65007fd14d544a3a,"[15, 24]",21,NEWMA_m,"[16, 21]"
+351481,airquality_sensor_localized_twoevent,403b5732d65cf90f58f688df37e134b1ec2a11c97bed8ddc65007fd14d544a3a,"[15, 24]",21,NEWMA_4m,"[16, 21]"

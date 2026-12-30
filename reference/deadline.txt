@@ -1,0 +1,27 @@
+Last block 24 control histories with a start {'LEDD': 0, 'chronological': 1}
+               hit  exclusive  dual  exclusive_exact    n  U
+method                                                      
+LEDD             0          0     0                0  726  6
+chronological  155        153   134              134  875  2
+                        hit  dual
+method        case               
+LEDD          mean        0     0
+              relation    0     0
+chronological mean       93    80
+              relation   62    54
+Last block 28 control histories with a start {'LEDD': 4, 'chronological': 2}
+               hit  exclusive  dual  exclusive_exact    n  U
+method                                                      
+LEDD            69         66    63               62  795  6
+chronological  164        161   137              136  884  2
+                        hit  dual
+method        case               
+LEDD          mean       35    33
+              relation   34    30
+chronological mean       97    82
+              relation   67    55
+Active counts out of 15120 {'LEDD': 6451, 'chronological': 2616}
+t              -1    22   23   24   25   26   27   28
+method                                               
+LEDD           651    0    0    0   30   22   11    6
+chronological  556    7  114   34    5    2    0    2

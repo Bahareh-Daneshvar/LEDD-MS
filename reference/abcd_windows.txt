@@ -1,0 +1,9 @@
+Suite 1 2 ([17, 14], 31, 0.1091)
+Suite 1 6 ([21, 26], 15, 0.1716)
+Suite 1 before next onset or end ([21, 26], 15, 0.1716)
+Replication 2 ([51, 56], 63, 0.3509)
+Replication 6 ([87, 66], 17, 0.5065)
+Replication before next onset or end ([96, 74], 0, 0.563)
+mean 4 exclusive 3
+scale 51 exclusive 50
+pair 1 exclusive 0

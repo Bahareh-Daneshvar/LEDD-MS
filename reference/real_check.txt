@@ -1,0 +1,66 @@
+                     events  matches  starts  active  blocks  shifted      pct  pooled_F1
+dataset m   method                                                                       
+HAPT    100 ABCD        358      313    1280     NaN   10707  92.5796      NaN     0.3822
+            Fixed       358       58     134  9585.0   10707  13.2132  89.5209     0.2358
+            LEDD        358      206     588  5005.0   10707  57.9740  46.7451     0.4355
+            Rolling     358      303     554  2263.0   10707  54.2302  21.1357     0.6645
+Insects 50  ABCD          5        0       4     NaN    1048   0.0370      NaN     0.0000
+            Fixed         5        0      43   607.0    1048   0.6517  57.9198     0.0000
+            LEDD          5        4      18   103.0    1048   0.2302   9.8282     0.3478
+            Rolling       5        3       6    15.0    1048   0.0921   1.4313     0.5455
+        100 ABCD          5        0       4     NaN     520   0.1041      NaN     0.0000
+            Fixed         5        0      10   361.0     520   0.2993  69.4231     0.0000
+            LEDD          5        4      10    76.0     520   0.2843  14.6154     0.5333
+            Rolling       5        4       9    23.0     520   0.2663   4.4231     0.5714
+        250 ABCD          5        0       4     NaN     203   0.2893      NaN     0.0000
+            Fixed         5        0       2   158.0     203   0.1331  77.8325     0.0000
+            LEDD          5        2       8    66.0     203   0.5736  32.5123     0.3077
+            Rolling       5        4       6    17.0     203   0.3864   8.3744     0.7273
+hit                0    1
+dataset m   pre          
+HAPT    100 0     28  153
+            1    124   53
+Insects 50  0      1    4
+        100 0      0    3
+            1      1    1
+        250 0      0    1
+            1      3    1
+dataset   m  record  person  onset   t  hit  matched_row  rolling_hit  pre  active  same  rank1  same_rank1  adopt  reject
+Insects 250       0       0  14352  57    1        14999            1    1       2     1      3           1      1       0
+Insects 250       0       0  19500  78    0           -1            1    1       3     3      3           3      0       2
+Insects 250       0       0  33240 132    1        33499            1    0       2     3      3           3      0       0
+Insects 250       0       0  38682 154    0           -1            1    1       3     3      3           3      0       0
+Insects 250       0       0  39510 158    0           -1            0    1       3     3      3           3      0       1
+Open misses 124 all 3 active 96 all 3 rank one 97 all 3 same rank one 86
+{'m': 12400, 'record': 3805, 'person': 1891, 'onset': 597301, 't': 5911, 'hit': 0, 'matched_row': -124, 'rolling_hit': 101, 'pre': 124, 'active': 336, 'same': 339, 'rank1': 335, 'same_rank1': 323, 'adopt': 25, 'reject': 219}
+HAPT example {'data_part': 0.449125018482, 'reference_part': -0.409916682153, 'observed_change': 0.0392083363281}
+Pair cap check, m=250 [{'cap': 32, 'D_enabled_blocks': 0, 'hits': 2, 'starts': 8}, {'cap': 33, 'D_enabled_blocks': 203, 'hits': 2, 'starts': 8}]
+Same HAPT markers split by LEDD-MS state on the preceding block
+     hit  rolling_hit
+pre                  
+0    153          150
+1     53          153
+pre  hit  rolling_hit
+0    0    0               10
+          1               18
+     1    0               21
+          1              132
+1    0    0               23
+          1              101
+     1    0                1
+          1               52
+dtype: int64
+dataset   m      method  matches  starts  events           source  precision  recall     F1
+   HAPT 100 Rolling MMD      287     504     358 aggregate counts     0.5694  0.8017 0.6659
+   HAPT 100     Rolling      303     554     358    timing ledger     0.5469  0.8464 0.6645
+   HAPT 100        LEDD      206     588     358    timing ledger     0.3503  0.5754 0.4355
+   HAPT 100        ABCD      313    1280     358    timing ledger     0.2445  0.8743 0.3822
+   HAPT 100       Fixed       58     134     358    timing ledger     0.4328  0.1620 0.2358
+   HAPT 100       NEWMA       63     203     358 aggregate counts     0.3103  0.1760 0.2246
+Insects 250     Rolling        4       6       5    timing ledger     0.6667  0.8000 0.7273
+Insects 250 Rolling MMD        3       9       5 aggregate counts     0.3333  0.6000 0.4286
+Insects 250        LEDD        2       8       5    timing ledger     0.2500  0.4000 0.3077
+Insects 250       NEWMA        1       7       5 aggregate counts     0.1429  0.2000 0.1667
+Insects 250        ABCD        0       4       5    timing ledger     0.0000  0.0000 0.0000
+Insects 250       Fixed        0       2       5    timing ledger     0.0000  0.0000 0.0000
+Matched HAPT markers with eight blocks in preceding posture and differing first ranks 71 54

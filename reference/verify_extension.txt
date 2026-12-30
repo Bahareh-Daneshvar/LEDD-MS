@@ -1,0 +1,5 @@
+Replication Matched rolling {'controls': 60, 'n': 180, 'led_hit': 176, 'other_hit': 145, 'led': 166, 'other': 139, 'common': 144, 'common_led': 138, 'common_other': 138, 'same': 143, 'same_led': 137, 'same_other': 137}
+Replication Roll+Readout {'controls': 60, 'n': 180, 'led_hit': 176, 'other_hit': 165, 'led': 166, 'other': 129, 'common': 163, 'common_led': 153, 'common_other': 128, 'same': 162, 'same_led': 152, 'same_other': 127}
+Weak pair Matched rolling {'controls': 60, 'n': 60, 'led_hit': 38, 'other_hit': 25, 'led': 36, 'other': 25, 'common': 20, 'common_led': 20, 'common_other': 20, 'same': 17, 'same_led': 17, 'same_other': 17}
+Weak pair Roll+Readout {'controls': 60, 'n': 60, 'led_hit': 38, 'other_hit': 12, 'led': 36, 'other': 11, 'common': 10, 'common_led': 10, 'common_other': 9, 'same': 9, 'same_led': 9, 'same_other': 8}
+Return episodes checked

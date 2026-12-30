@@ -1,49 +1,42 @@
 # LEDD-MS
 
-**Label-free detection and diagnosis of successive distribution shifts**
+**Explainable Drift Detection and Feature-Level Diagnosis in Unlabelled Data Streams**
 
-This private research snapshot contains the streaming implementation, the Figure 2 walkthrough and selected reproducible experiments.
+[**Play Figure 2**](https://bahareh-daneshvar.github.io/LEDD-MS/) · [Second alarm](https://bahareh-daneshvar.github.io/LEDD-MS/#pair-27) · [Video S1](https://bahareh-daneshvar.github.io/LEDD-MS/Video_S1_Figure_2.mp4) · [Experiment guide](CODE_S1.md)
 
-## Start here
+LEDD-MS uses the evidence behind a drift alarm to rank measurements for inspection. It also selects features without requiring a known set size. The current reference governs alarm decisions. Once it has been renewed, the initial reference provides a second report on cumulative change.
 
-Download and extract the repository ZIP. No installation is needed to view the following files.
+This repository accompanies version **18.3**. The streaming monitor is unchanged. This update adds the current artwork and interactive supplement, checks of automatic feature selection, and analyses of event matching and alarm deadlines.
 
-| File | How to use it |
+## Follow one stream
+
+At block 27, why does one report flag two features and the other four? Use the slider or jump to one of the blocks below. Switch paths to see what happens with the same random draws when one or both interventions are absent. The **توضیح فارسی** button shows a Persian explanation of the current block.
+
+| Jump to a block | What happens |
 | --- | --- |
-| [Interactive Supplement I1](replay/Figure_2_Interactive.html) | Open the downloaded HTML file in a browser with JavaScript enabled. Press **Play** or use the slider. The replay works offline. |
-| [Video S1](replay/Video_S1_Figure_2.mp4) | Watch the captioned 96-second walkthrough without audio. |
-| [Figure 2](figures/LEDD-MS_Figure2.pdf) | Zoom in on the five panels in the vector PDF. |
-| [Python example](examples/monitor.py) | Run the monitor on the same stream, one block at a time. |
+| [14 · Warning](https://bahareh-daneshvar.github.io/LEDD-MS/#pair-14) | The means of features 6 and 9 move in opposite directions. |
+| [15 · First alarm](https://bahareh-daneshvar.github.io/LEDD-MS/#pair-15) | A second candidate confirms the change. The two references still agree. |
+| [22 · Renewal](https://bahareh-daneshvar.github.io/LEDD-MS/#pair-22) | The new current reference represents the changed means. Its rank is 294, while the historical rank remains 1. |
+| [27 · Second alarm](https://bahareh-daneshvar.github.io/LEDD-MS/#pair-27) | The recent report flags the new correlation between features 2 and 8. The cumulative report also flags 6 and 9. |
+| [27 · First shift only](https://bahareh-daneshvar.github.io/LEDD-MS/#hold-27) | Without the new correlation, the second alarm disappears. |
+| [33 · No injected changes](https://bahareh-daneshvar.github.io/LEDD-MS/#natural-33) | A warning clears at block 34. |
 
-## Reading Figure 2
+The replay displays recorded outputs for a selected Gaussian history, seed 11300002. Each path has 38 blocks of 250 observations. Block and feature indices start at zero. The Python example runs the monitor on the stream. Aggregate results are evaluated separately.
 
-**Why are four features flagged at the second alarm when only two have just changed?**
+[![Figure 2. Observations, evidence, alarm decisions and feature reports.](figures/LEDD-MS_Figure2.png)](figures/LEDD-MS_Figure2.pdf)
 
-In the worked example, features 6 and 9 keep the new means they acquired at block 14. At block 26 a correlation appears between features 2 and 8. The current reference has already absorbed the first shift. It determines alarms and helps isolate the new change. The fixed reference retains the original baseline for the cumulative report.
+### Offline and print versions
 
-The selected Gaussian example uses seed 11300002. A [compact replay](docs/index.html) also includes Persian explanations. Open it locally to use the following block links. Use the path selector to compare the two shifts with a stream that has only the first shift and a stream that has neither. The replay displays stored monitor outputs. The Python scripts below regenerate those outputs from the seed.
+Download the repository ZIP and extract it before opening the files. To use a single file, download the standalone interactive supplement and open it in a browser with JavaScript enabled.
 
-| Jump to | What to inspect |
-| --- | --- |
-| [Block 15](docs/index.html#pair-15) | The first alarm has one shared report. |
-| [Block 22](docs/index.html#pair-22) | Renewal puts the current rank at 294. The historical rank remains 1. |
-| [Block 27](docs/index.html#pair-27) | The recent report flags 2 and 8. The cumulative report also flags 6 and 9. |
-| [First shift only](docs/index.html#hold-27) | The second alarm disappears. |
-| [Neither shift](docs/index.html#natural-33) | A warning at 33 clears at 34. |
+- [Interactive Supplement I1](replay/Interactive_Supplement_I1.html) contains the standalone replay used in the paper.
+- [Bilingual replay](docs/index.html) includes the same trace, a Persian guide, playback speed controls and links to the other formats.
+- [Visual walkthrough](replay/Figure_2_Interactive.html) and [Video S1](replay/Video_S1_Figure_2.mp4) present five views of the same example. The 95.8-second video has on-screen explanations and no audio. The paper groups this information into three panels.
+- Vector artwork includes [Figure 1](figures/LEDD-MS_Figure1.pdf), [Figure 2](figures/LEDD-MS_Figure2.pdf), [Figure 3](figures/LEDD-MS_Figure3.pdf) and [Figure S1](figures/LEDD-MS_FigureS1.pdf).
 
-[Figure 2 as a vector PDF](figures/LEDD-MS_Figure2.pdf)
+## Run the example
 
-![Two successive shifts, alarm decisions and reports from two references](figures/LEDD-MS_Figure2.png)
-
-## Scope
-
-This package contains the streaming monitor, a worked example, its two controls, and the LEDD-MS runs for Principal Replication and Weak Pair. All inputs are generated locally. The worked example is a selected successful trajectory. Use panel aggregates to assess performance.
-
-The multi-cluster experiment includes both gap lengths and two matched-view rolling controls. The remaining baselines, Suite 1, dedicated stationary tests, real-world data runs and other ablations are outside this snapshot. All included experiments generate their inputs locally. No raw participant data, passwords or access tokens are needed.
-
-## Run the code
-
-Run commands from the root directory in a fresh CPython 3.12 environment. On Linux or macOS run the first two lines below. On Windows activate the environment with `.venv\Scripts\activate` instead of the second line. The tested system used CPython 3.12.16 on Linux x86-64.
+Run from the repository root with CPython 3.12 and assertions enabled. These activation commands are for Linux and macOS. In Windows PowerShell use `.venv\Scripts\Activate.ps1`.
 
 ```sh
 python -m venv .venv
@@ -51,70 +44,43 @@ python -m venv .venv
 python -m pip install -r requirements-figures.txt
 python -m examples.monitor
 python -m experiments.figure2
-python tests/verify.py --rebuilt
-python scripts/site.py
+python -m experiments.report_trace
 python scripts/figures.py
+python scripts/site.py --pages
+python tests/verify.py --rebuilt
 ```
 
-For monitoring and replication alone, install `requirements.txt`. The example processes a finite numeric stream one block at a time. The first eight blocks initialise the model. All subsequent blocks have the same shape. Diagnostics are read only. The primary configuration uses two consecutive candidate blocks. This example uses zero-based block and feature indices.
+The figure scripts check the block-level outputs and write vector figures and previews under `build/figures/`. The site builder refreshes `docs/index.html` and assembles the static site under `build/pages/`. The video, standalone supplement and visual walkthrough are supplied as rendered media. An optional `node tests/check_site.js` checks the compact interface, including all 114 states, playback, language toggle and direct links.
 
-- `experiments.figure2` regenerates the three streams, verifies their SHA-256 hashes and the 114 archived block records, and writes `build/replay.json`, `build/samples.npz` and `build/flags.csv`. The first eight records in each stream document initialisation.
-- `scripts/site.py` rebuilds `docs/index.html` from the regenerated trace. Run `node tests/check_site.js` for an optional JavaScript smoke test. It exercises the rendering functions with a simulated DOM, playback, the language toggle, and selected block links.
-- `scripts/figures.py` writes combined and split figures in PDF, SVG and PNG to `build/figures/`. The PDF and PNG in `figures/` are the ready-to-read copies. The Inter font licence is in `fonts/OFL.txt`.
+## Check the reported results
 
-## Replicate the controlled panels
-
-```sh
-python -m experiments.replication
-python -m experiments.replication --all
-```
-
-The first command checks one history. The second runs 30 independent Gaussian histories and 30 AR(1) histories with coefficient 0.4. Each history produces six paths of 38 blocks, each with 250 rows and ten features. Identical input prefixes share a saved monitor state. Each continuation then uses a separate deep copy. The three principal continuations introduce a second mean, scale or correlation shift. A fourth introduces weaker correlation. Two more are controls. This gives 360 paths grouped into 60 histories, including 240 paths with two shifts.
-
-| LEDD-MS panel | Paths | First matched | Second matched | Unmatched starts | Mean event F1 | Mean iAP | Recent exact | Dual exact |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Principal Replication | 180 | 180 | 176 | 7 | 0.9861 | 0.9889 | 176 | 166 |
-| Weak Pair | 60 | 60 | 38 | 27 | 0.8022 | 0.8167 | 38 | 36 |
-
-The full run writes `build/replication.csv` for comparison with `reference/controlled_results.csv`. The one-history check writes `build/one_history.csv`. Match the first alarm start in each inclusive window [14, 16] and [26, 28]. Average F1 across paths. A missed event receives zero average precision. Exact recovery uses the known target sizes for evaluation. The two-block green flags in Figure 2 are a separate diagnostic that estimates the supported set without target sizes.
-
-## Multi-cluster mixtures
-
-Run these commands separately according to the desired coverage.
+The [Code S1 guide](CODE_S1.md) covers the inputs, scripts, recorded outputs and limits of each check. Use `requirements.txt` for the experiments alone. The archived comparisons do not require raw sensor files.
 
 | Command | Coverage |
 | --- | --- |
-| `python -m experiments.mixtures --summary` | Print the stored results immediately. |
-| `python -m experiments.mixtures` | Recompute one history for both gaps and all three methods. |
-| `python -m experiments.mixtures --index 0` | Recompute one history from each of the six families. |
-| `python -m experiments.mixtures --all` | Recompute all 360 histories. This is the longest job. |
+| `python tests/verify.py` | Verify the file manifest, the three replay paths and 6,480 mixture records using only the Python standard library. |
+| `python audit.py` | Recount key results from archived outputs. |
+| `python -m experiments.suite1` | Replay one seed across ten synthetic development scenarios. The two semi-real scenarios require separate inputs. |
+| `python -m experiments.replication --all` | Run all 60 histories, including 360 paths, and verify the pooled LEDD-MS sets on the principal panel. Omit `--all` to try one history. |
+| `python diagnosis.py` | Recount automatic feature selection and DF-Locate at common alarm times. |
+| `python -m experiments.mixtures --summary` | Summarise both gaps and both rolling reference orders. Use `--index 0` in place of `--summary` to run one history in each context. |
+| `python check_controlled.py` | Recount controlled comparisons, ablations and stationary alarm counts. |
+| `python check_real.py` | Recount recorded alarm timing and workload. |
+| `python comparability.py` | Compare common deadlines, the participant-level HAPT interval and recent feature selections. |
+| `python deadline.py --summary` | Recount the post-hoc extension of the short-gap streams. Use `--workers 1` in place of `--summary` to regenerate the extension. |
 
-The archive contains 6,480 method-path records. Each of the six families contributes 60 histories. Each history branches into mean, correlation and first-change-only paths for gaps of 16 and 6 blocks. The first-change-only controls are excluded from the following denominators. The inclusive second-event window covers the onset block and its two successors. Dual recovery requires a timely alarm and exact recent and cumulative sets at the known target sizes.
+### Reading the results
 
-| Gap | Reference policy | Timely second starts | Exact dual | Unmatched starts | Active blocks |
-| ---: | --- | ---: | ---: | ---: | ---: |
-| 16 | LEDD-MS | 355/720 | 320/720 | 14 | 29.85% |
-| 16 | Rolling, fit earlier four | 223/720 | 202/720 | 8 | 13.66% |
-| 16 | Rolling, fit later four | 102/720 | 94/720 | 14 | 8.74% |
-| 6 | LEDD-MS | 0/720 | 0/720 | 6 | 43.77% |
-| 6 | Rolling, fit earlier four | 155/720 | 134/720 | 2 | 20.56% |
-| 6 | Rolling, fit later four | 1/720 | 1/720 | 8 | 12.12% |
+On Principal Replication, LEDD-MS confirmed 176 of 180 second changes on time. At the annotated feature counts, both rankings were exact on 166 paths. Without supplying the counts, the pooled screen recovered both sets on 121 paths and DF-Locate on 86. Both selectors used the same alarms, with the four missed events counted as failures for each. DF-Locate recovered more scale shifts.
 
-Both rolling controls use the eight blocks immediately preceding each query. The four fit blocks are the earlier half for `chronological` and the later half for `latest`. The other half supplies calibration. Both keep the initial reference for cumulative reporting. The observed advantage at gap 16 comes with more active blocks and does not carry over to gap 6.
+For the mixtures, exact recovery requires a timely second confirmation and both feature sets at their annotated sizes. The matched rolling control uses the preceding eight blocks, fitting on the earlier four. Each row includes 720 intervention paths.
 
-## Verification and limitations
+| Gap | Second deadline | LEDD-MS | Matched rolling |
+| --- | --- | ---: | ---: |
+| 16 blocks | Onset through two blocks later | 320 | 202 |
+| 6 blocks | Onset through two blocks later | 0 | 134 |
+| 6 blocks | Onset through six blocks later, follow-up | 63 | 137 |
 
-Run `python tests/verify.py` from the project root for a standard-library check of the packaged files, the alarm sequence and the stored mixture totals. After running `python -m experiments.figure2`, add `--rebuilt` to compare all 114 regenerated records against the full interactive supplement. The compact replay can be regenerated independently. The full HTML and MP4 are supplied as rendered media.
+The advantage at the longer gap mainly reflects more timely second confirmations. Short gaps can leave the first episode open. The follow-up extends the same histories by four blocks and keeps the primary results intact.
 
-`reference/mixtures.csv.gz` contains the archived path hashes, alarm times, active counts and evaluation fields. The two rolling methods also include rank sequences. Each mixture rerun checks its own records before writing them to `build/`.
-
-
-The numerical routines are drawn from the archived research implementation. The drivers and presentation layer were reorganised for this package. Run Python with assertions enabled. The detector never receives onset labels, feature targets or archived answers. The scripts use one numerical thread and compare results with saved records after processing.
-
-- `reference/figure2.json` and `reference/blocks.csv` document the original example, including the confirmation-block scores. The replay computes two-block support separately using `at_opening`. The support sets happen to agree for this example. See `build/flags.csv` for both calculations.
-- `reference/replication.csv` contains the archived input digests, alarms, rankings, renewal times and active counts. Each full run checks those fields, including historical rankings at matched second events when available.
-- `reference/controlled_results.csv` is the derived summary by path from a checked run. It is not an independent source of observations. Numerical libraries can differ across platforms. Investigate any failing checks before accepting a changed trace.
-
-### Checks performed for this snapshot
-
-On Linux with CPython 3.12.16 the example matched all 114 stored interactive records. The 60-history replication reproduced the full controlled-results CSV byte for byte. We reran mixture index 0 in each of the six families and checked all 108 resulting records against the archive. The full mixture table above was aggregated from the archived runs. The remaining 354 mixture histories were not rerun during packaging.
+The release includes selected code and derived evaluation records. Raw sensor recordings, full external implementations and the complete real-data training pipelines are outside its scope. Real-data timing checks use saved alarm times where available. Rolling MMD and NEWMA in Table 11 use aggregate counts. The bundled Inter fonts are covered by [their licence](fonts/OFL.txt).
